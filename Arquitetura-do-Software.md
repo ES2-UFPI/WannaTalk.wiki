@@ -7,6 +7,6 @@ O módulo de navegação, em geral, gerencia a forma como o usuário encontra ro
 O módulo de perfil cuida dos perfis individuais de cada usuário, sendo subdividido em dois submódulos: Informações do Perfil e Conquistas. Em Informações do Perfil, serão apresentados os dados pessoais do usuário. No submódulo de Conquistas, serão exibidas as conquistas e recompensas do usuário.
 O módulo de narração com agentes gerencia as conversas entre o chatbot e o usuário. Aqui, o usuário poderá selecionar o idioma que deseja treinar, o contexto da conversa e o agente com quem deseja interagir.
 ### Proxy
-O padrão de projeto Proxy é uma solução que visa evitar a sobrecarga desnecessária de recursos, como requisições frequentes ao banco de dados, ao fornecer um substituto ou representante para outro objeto. No contexto do seu projeto, o Proxy será aplicado para minimizar o impacto de operações intensivas, como buscas e filtragens de roteiros e usuários no módulo de navegação.
+O padrão de projeto Proxy é uma solução que visa evitar a sobrecarga desnecessária de recursos, como requisições frequentes ao banco de dados, ao fornecer um substituto ou representante para outro objeto. No contexto do projeto, o Proxy será aplicado para minimizar o impacto de operações intensivas nas buscas e filtragens de roteiros e usuários no módulo de navegação.
 
 
