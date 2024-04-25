@@ -15,11 +15,11 @@ O módulo de navegação, em geral, gerencia a forma como o usuário encontra ro
 O módulo de perfil cuida dos perfis individuais de cada usuário, sendo subdividido em dois submódulos: Informações do Perfil e Conquistas. Em Informações do Perfil, serão apresentados os dados pessoais do usuário. No submódulo de Conquistas, serão exibidas as conquistas e recompensas do usuário.
 
 O módulo de narração com agentes gerencia as conversas entre o chatbot e o usuário. Aqui, o usuário poderá selecionar o idioma que deseja treinar, o contexto da conversa e o agente com quem deseja interagir.
-![3](https://github.com/ES2-UFPI/WannaTalk/assets/106578692/a921b3b9-680b-480c-a9f0-6c51b86b5c7f)
 
+![3](https://github.com/ES2-UFPI/WannaTalk/assets/106578692/595d9e66-4610-4058-b8fd-e92963bdc63b)
 
 ### Proxy
-O padrão de projeto Proxy tem como finalidade evitar a sobrecarga desnecessária de recursos, como requisições frequentes ao banco de dados, ofornecendo um substituto/representante para a camada de dados. No contexto do projeto, o Proxy será aplicado para minimizar o impacto de operações intensivas nas buscas e filtragens de roteiros e usuários no módulo de navegação.
+o padrão de projeto Proxy será aplicado no módulo de navegação na camada de visualização para minimizar o impacto de operações repetitivas nas buscas e filtragens de roteiros e perfis de usuários, evitando, assim, a sobrecarga desnecessária de recursos.
 
 ## Camada Lógica
 Na estrutura da camada lógica, cada módulo representa uma classe primordial de dados do sistema. Cada um desses módulos é encarregado de manipular a lógica associada à sua classe específica de dados.
@@ -28,7 +28,8 @@ Esses módulos operam dentro de uma estrutura lógica mais ampla, que tem a resp
 
 Além disso, será utilizado o padrão de projeto Prototype para clonar agentes e roteiros, otimizando a criação de novos objetos baseados em modelos existentes.
 
-![1](https://github.com/ES2-UFPI/WannaTalk/assets/106578692/383b25c1-067c-4a8a-beb3-ca969087a5e9)
+![4](https://github.com/ES2-UFPI/WannaTalk/assets/106578692/5f46b52a-b993-43ca-a3a5-c054f171cc52)
+
 
 ## Camada de Dados
 A aplicação Web ou Mobile (cliente) se comunicará com o servidor (REST API) por meio de requisições. Este servidor de aplicação está implantado em um serviço e irá comunicar-se com o banco de dados, que deve estar separado. Dessa forma, alterações no cliente, servidor de aplicação ou banco de dados não afetam diretamente as outras camadas citadas, desde que as independências sejam bem definidas.
