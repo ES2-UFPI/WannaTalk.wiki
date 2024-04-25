@@ -1,6 +1,8 @@
 # Visão Geral
 O projeto seguirá uma arquitetura em camadas composta por Visualização, Lógica e Dados. Na camada cliente, também conhecida como camada de visualização, será estabelecida a interação com a camada lógica, apresentando as informações das solicitações do usuário. A camada lógica, por sua vez, assumirá a responsabilidade pelo processamento das requisições provenientes da camada de visualização. Já na camada de banco de dados, denominada como camada de dados, a camada lógica realizará armazenamento e recuperação de todos os dados do “WannaTalk?”.
 
+
+
 # Detalhamento dos módulos
 
 ## Camada de Visualização
@@ -14,6 +16,7 @@ O padrão de projeto Proxy é uma solução que visa evitar a sobrecarga desnece
 
 ## Camada Lógica
 Na estrutura da camada lógica, cada módulo representa uma classe primordial de dados do sistema. Cada um desses módulos é encarregado de manipular a lógica associada à sua classe específica de dados. Esses módulos operam dentro de uma estrutura lógica mais ampla, encarregada de distribuir as tarefas e processos para os módulos pertinentes, bem como de comunicar-se com a camada de visualização ou de dados, ou então, de receber os resultados das operações realizadas pelos módulos. Essa abordagem garante uma organização coesa e eficiente da lógica de negócios do sistema, proporcionando uma separação clara das responsabilidades e promovendo a reutilização de código. Será utilizado o padrão de projeto Prototype para clonar agentes, roteiros.
+![Camada Lógica.png](https://drive.google.com/file/d/1jwuPFNDlfDWC_TyT5tAbHMPKhLcrf_mP/view?usp=drive_link)
 
 ## Camada de Dados
 Na arquitetura em camadas, possui natureza atômica. Ao contrário das outras camadas, ela se concentra exclusivamente na gestão dos dados brutos. Enquanto a camada lógica pode ter uma estrutura semelhante à divisão dos dados, a interação com o banco de dados é simplificada para o front-end da aplicação, que se comunica com ele por meio de uma interface única. Essa abordagem simplifica a comunicação entre o front-end e a camada de dados, garantindo uma interação consistente e direta. Ao centralizar toda a comunicação com o banco de dados em uma interface padronizada, a arquitetura promove uma estrutura mais clara e modular. Essa clareza facilita a compreensão do sistema e sua manutenção, além de permitir a implementação eficaz de estratégias de otimização de desempenho.
