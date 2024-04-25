@@ -39,8 +39,7 @@ Essa abordagem de arquitetura em camadas e separação de preocupações é fund
 # Diagrama de implantação
 A aplicação Web ou Mobile (cliente) se comunicará com o servidor (REST API) através de requisições. Este servidor de aplicação está implantado em um serviço, e irá comunicar-se com o banco de dados, que deve estar separado. Assim, alterações no cliente, servidor de aplicação ou banco de dados não afetam diretamente as outras camadas citadas, desde que bem definidas as independências.
 
-![1](https://github.com/ES2-UFPI/WannaTalk/assets/106578692/2378c195-8161-4c14-9e5a-b68ed8e905f7)
-
+![Imagens para doc Arquitetura](https://github.com/ES2-UFPI/WannaTalk/assets/106578692/a4907868-a666-4634-a3ea-f2ed489ddbe9)
 
 # Definição Tecnológica
 
