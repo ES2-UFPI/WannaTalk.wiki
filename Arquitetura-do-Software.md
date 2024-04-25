@@ -24,3 +24,11 @@ A aplicação Web ou Mobile (cliente) se comunicará com o servidor (REST API) a
 # Definição Tecnológica
 
 
+|                           | Tecnologias |
+|-------------|-------------|
+| Editor de código fonte  |  Visual Studio Code |
+| Linguagem de Programação  | Python |
+| Front-End  | React, Next.JS, Tailwind, Bootstrap, Redux  |
+| Back-End  | Django, JSON Web Tokens (JWT)|
+| Documentação  |Swagger, Sphinx |
+|Testes | Pytest, Insomnia REST  |
