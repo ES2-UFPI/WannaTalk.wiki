@@ -55,7 +55,7 @@ paths:
         '200':
           description: OK</code>
 </pre>
-<img src="https://uploaddeimagens.com.br/imagens/QSlDAA8" alt="Descrição da imagem">
+<img src="https://uploaddeimagens.com.br/images/004/776/869/original/swagger.PNG?1714343618" alt="Descrição da imagem">
 
 
 
