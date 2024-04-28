@@ -55,7 +55,7 @@ paths:
         '200':
           description: OK</code>
 </pre>
-
+![](https://uploaddeimagens.com.br/imagens/QSlDAA8)
 
 
 
