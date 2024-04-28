@@ -32,6 +32,108 @@ E depois, verifica-se se a instalação ocorreu como previsto utilizando os coma
 
 ▷ Felipe felipe
 
+## PostgreSQL
+### O que é?
+
+PostgreSQL é um sistema de gerenciamento de banco de dados relacional de código aberto que utiliza a linguagem SQL (Structured Query Language) para consultar e manipular dados. Ele é altamente respeitado por sua robustez, confiabilidade e recursos avançados. Aqui estão alguns fundamentos:
+
+### Vantagens:
+• Rico em recursos: Oferece uma ampla gama de recursos avançados, como suporte a JSON, XML, replicação, particionamento e índices avançados.
+
+• Confiabilidade e robustez: Conhecido por sua estabilidade e capacidade de lidar com grandes volumes de dados e cargas de trabalho complexas.
+
+### Instalação do PostgreSQL na máquina
+ link da documentação: https://www.postgresql.org/download/
+
+### Integração com Node.js
+Instale o módulo node-postgres: Comece instalando o pacote pg no seu projeto Node.js. Você pode fazer isso usando o npm ou yarn.
+
+<pre class="notranslate">
+<code>npm install pg
+ou
+yarn add pg</code>
+</pre>
+
+### Criando uma conexão com o PostgreSQL
+
+<pre class="notranslate">
+<code>const { Pool } = require('pg');
+
+
+const pool = new Pool({
+    user: 'seu_usuario',
+    host: 'localhost',
+    database: 'sua_database',
+    password: 'sua_senha',
+    port: 5432, // Porta padrão do PostgreSQL
+}); </code>
+</pre>
+ 
+
+### Gerenciamento de Conexões:
+O node-postgres gerencia a abertura e o fechamento das conexões automaticamente usando um pool de conexões para evitar vazamentos de recursos.
+
+### Lidando com requisições:
+<pre>
+
+<code>pool.query('SELECT * FROM sua_tabela')
+    .then(results => {
+        console.log('Resultado da consulta:', results.rows);
+    })
+    .catch(error => {
+        console.error('Erro ao executar a consulta:', error);
+    });</code>
+</pre>
+
+### Comandos básicos
+<pre class="notranslate">
+<code>\l  // Lista → Lista todas as bases de dados disponíveis
+
+Create DATABASE nome_da_base_de_dados; // Cria uma base de dados
+
+\c nome_da_base_de_dados; // Conecta-se à base de dados
+
+\dt // Listagem de tabela
+
+Create table nome_tabela ( coluna tipo, coluna tipo, ... ,coluna tipo); // Cria uma tabela
+
+\d nome_tabela // Descreve a tabela<code>
+</pre>
+
+### Comandos SQL básicos se mantêm os mesmos
+<pre class=""notranslate>
+<code>
+CREATE TABLE nome_da_tabela (  // Criação de tabela
+    coluna1 tipo1,
+    coluna2 tipo2,
+    coluna3 tipo3,
+    ...
+);
+
+
+INSERT INTO nome_da_tabela (coluna1, coluna2, coluna3, ...) VALUES (valor1, valor2, valor3, ...); // Adição de dados
+
+SELECT coluna1, coluna2, ... FROM nome_da_tabela WHERE condição; // Seleção de dados
+
+UPDATE nome_da_tabela SET coluna1 = novo_valor1, coluna2 = novo_valor2, ... WHERE condição; // Atualização de dados
+
+DELETE FROM nome_da_tabela WHERE condição;  // Deleção de dados
+
+ALTER TABLE nome_da_tabela ADD coluna_nova tipo_novo;                 // Atualização de tabela ( adição de coluna)
+
+ALTER TABLE nome_da_tabela DROP COLUMN nome_da_coluna;                 // Atualização de tabela (remoção de coluna)
+
+ALTER TABLE nome_da_tabela ALTER COLUMN nome_da_coluna TYPE novo_tipo; // Atualização de tabela(mudança de tipo de coluna)
+
+DROP TABLE nome_da_tabela;   // Deleção de tabela
+
+CREATE INDEX nome_do_indice ON nome_da_tabela (coluna1, coluna2, ...); // Criação de índice
+
+ALTER INDEX nome_do_indice RENAME TO novo_nome_do_indice;   // Atualização de índice
+
+DROP INDEX nome_do_indice; // Deleção de índice</code>
+</pre>
+
 ## Swagger 
 ![swaggerLOgo](https://github.com/ES2-UFPI/WannaTalk/assets/97709889/30267173-dc46-4db1-a6df-00d16982ce33)
 ### Introdução
