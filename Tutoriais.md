@@ -32,14 +32,14 @@ E depois, verifica-se se a instalação ocorreu como previsto utilizando os coma
 
 ▷ Felipe felipe
 
- 
-## Introdução
+## Swagger 
+### Introdução
 O Swagger é uma ferramenta popular para documentar APIs RESTful de uma forma clara e fácil de entender. Ele permite que desenvolvedores, clientes e outras partes interessadas compreendam rapidamente como usar sua API, quais endpoints estão disponíveis, quais parâmetros são necessários e quais respostas esperar.
-## Instalação e Configuração do Swagger
+### Instalação e Configuração do Swagger
 Comece instalando a ferramenta Swagger adequada ao seu ambiente de desenvolvimento. Por exemplo, se estiver desenvolvendo em Java, pode integrar o Swagger usando o Swagger Core. Para Node.js, o Swagger Node é uma opção popular. Além disso, você pode optar por usar o Swagger Editor para editar seus arquivos de especificação diretamente no navegador ou o Swagger UI para visualizar a documentação gerada.
-## Definição da API com o Swagger (OpenAPI)
+### Definição da API com o Swagger (OpenAPI)
 Utilize a especificação OpenAPI para descrever sua API de forma detalhada e precisa. Isso inclui definir o título da API, descrição, versão, caminhos (endpoints), métodos HTTP suportados, parâmetros, esquemas de resposta e qualquer outra informação relevante. Certifique-se de incluir exemplos de solicitação e resposta sempre que possível, para fornecer uma compreensão clara de como usar a API.
-## Exemplo de arquivo de especificação do Swagger (OpenAPI)
+### Exemplo de arquivo de especificação do Swagger (OpenAPI)
 
 <pre class="notranslate">
 <code>openapi: 3.0.0
@@ -59,8 +59,8 @@ paths:
 
 
 
-## Visualização da Documentação
+### Visualização da Documentação
 Após definir sua API usando a especificação OpenAPI, você pode gerar automaticamente a documentação da API em um formato legível para humanos. O Swagger UI é uma ferramenta popular que permite visualizar a documentação diretamente no navegador. Ele exibe uma interface interativa que permite explorar os endpoints, enviar solicitações HTTP e ver as respostas correspondentes.
-## Manutenção da Documentação
+### Manutenção da Documentação
 Uma das vantagens do Swagger é que ele mantém a documentação sincronizada com sua API. Sempre que você fizer alterações na sua API, basta atualizar o arquivo de especificação do Swagger e a documentação será atualizada automaticamente. Isso garante que a documentação esteja sempre atualizada e precisa.
 
