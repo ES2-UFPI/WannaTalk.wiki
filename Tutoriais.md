@@ -28,10 +28,6 @@ E depois, verifica-se se a instalação ocorreu como previsto utilizando os coma
 
 É importante ressaltar que as versões estáveis estarão com o identificador  'LTS', as versões com identificador “Current” representam as versões ainda com bugs, mas com as mais recentes funcionalidades. Para download prefira as “LTS”
 
-
-
-▷ Felipe felipe
-
 ## PostgreSQL
 ### O que é?
 
@@ -50,13 +46,15 @@ Instale o módulo node-postgres: Comece instalando o pacote pg no seu projeto No
 
 <pre class="notranslate">
 <code>npm install pg
+</code></pre>
 ou
+<pre class="notranslate">
 yarn add pg</code>
 </pre>
 
 ### Criando uma conexão com o PostgreSQL
 
-<pre class="notranslate">
+<pre>
 <code>const { Pool } = require('pg');
 
 
@@ -86,53 +84,78 @@ O node-postgres gerencia a abertura e o fechamento das conexões automaticamente
 </pre>
 
 ### Comandos básicos
-<pre class="notranslate">
+<pre>
 <code>\l  // Lista → Lista todas as bases de dados disponíveis
+</code></pre>
 
-Create DATABASE nome_da_base_de_dados; // Cria uma base de dados
+<pre>
+<code>Create DATABASE nome_da_base_de_dados; // Cria uma base de dados
+</code></pre>
 
-\c nome_da_base_de_dados; // Conecta-se à base de dados
+<pre>
+<code>\c nome_da_base_de_dados; // Conecta-se à base de dados
+</code></pre>
 
-\dt // Listagem de tabela
+<pre>
+<code>\dt // Listagem de tabela
+</code></pre>
 
-Create table nome_tabela ( coluna tipo, coluna tipo, ... ,coluna tipo); // Cria uma tabela
+<pre>
+<code>Create table nome_tabela ( coluna tipo, coluna tipo, ... ,coluna tipo); // Cria uma tabela
+</code></pre>
 
-\d nome_tabela // Descreve a tabela<code>
-</pre>
+<pre>
+<code>\d nome_tabela // Descreve a tabela
+</code></pre>
 
-### Comandos SQL básicos se mantêm os mesmos
-<pre class=""notranslate>
-<code>
-CREATE TABLE nome_da_tabela (  // Criação de tabela
-    coluna1 tipo1,
-    coluna2 tipo2,
-    coluna3 tipo3,
-    ...
-);
+### Comandos básicos da linguagem SQL e tipos se mantêm os mesmos
+<pre>
+<code>CREATE TABLE nome_da_tabela ( coluna1 tipo1, coluna2 tipo2, coluna3 tipo3);  // Criação de tabela
+</code></pre>
 
+<pre>
+<code>INSERT INTO nome_da_tabela (coluna1, coluna2, coluna3, ...) VALUES (valor1, valor2, valor3, ...); // Adição de dados
+</code></pre>
 
-INSERT INTO nome_da_tabela (coluna1, coluna2, coluna3, ...) VALUES (valor1, valor2, valor3, ...); // Adição de dados
+<pre>
+<code>SELECT coluna1, coluna2, ... FROM nome_da_tabela WHERE condição; // Seleção de dados
+</code></pre>
 
-SELECT coluna1, coluna2, ... FROM nome_da_tabela WHERE condição; // Seleção de dados
+<pre>
+<code>UPDATE nome_da_tabela SET coluna1 = novo_valor1, coluna2 = novo_valor2, ... WHERE condição; // Atualização de dados
+</code></pre>
 
-UPDATE nome_da_tabela SET coluna1 = novo_valor1, coluna2 = novo_valor2, ... WHERE condição; // Atualização de dados
+<pre>
+<code>DELETE FROM nome_da_tabela WHERE condição;  // Deleção de dados
+</code></pre>
 
-DELETE FROM nome_da_tabela WHERE condição;  // Deleção de dados
+<pre>
+<code>ALTER TABLE nome_da_tabela ADD coluna_nova tipo_novo;                 // Atualização de tabela ( adição de coluna)
+</code></pre>
 
-ALTER TABLE nome_da_tabela ADD coluna_nova tipo_novo;                 // Atualização de tabela ( adição de coluna)
+<pre>
+<code>ALTER TABLE nome_da_tabela DROP COLUMN nome_da_coluna;                 // Atualização de tabela (remoção de coluna)
+</code></pre>
 
-ALTER TABLE nome_da_tabela DROP COLUMN nome_da_coluna;                 // Atualização de tabela (remoção de coluna)
+<pre>
+<code>ALTER TABLE nome_da_tabela ALTER COLUMN nome_da_coluna TYPE novo_tipo; // Atualização de tabela(mudança de tipo de coluna)
+</code></pre>
 
-ALTER TABLE nome_da_tabela ALTER COLUMN nome_da_coluna TYPE novo_tipo; // Atualização de tabela(mudança de tipo de coluna)
+<pre>
+<code>DROP TABLE nome_da_tabela;   // Deleção de tabela
+</code></pre>
 
-DROP TABLE nome_da_tabela;   // Deleção de tabela
+<pre>
+<code>CREATE INDEX nome_do_indice ON nome_da_tabela (coluna1, coluna2, ...); // Criação de índice
+</code></pre>
 
-CREATE INDEX nome_do_indice ON nome_da_tabela (coluna1, coluna2, ...); // Criação de índice
+<pre>
+<code>ALTER INDEX nome_do_indice RENAME TO novo_nome_do_indice;   // Atualização de índice
+</code></pre>
 
-ALTER INDEX nome_do_indice RENAME TO novo_nome_do_indice;   // Atualização de índice
-
-DROP INDEX nome_do_indice; // Deleção de índice</code>
-</pre>
+<pre>
+<code>DROP INDEX nome_do_indice; // Deleção de índice
+</code></pre>
 
 ## Swagger 
 ![swaggerLOgo](https://github.com/ES2-UFPI/WannaTalk/assets/97709889/30267173-dc46-4db1-a6df-00d16982ce33)
