@@ -101,8 +101,7 @@ expect(sum(1, 2)).toBe(3);
 Após escrever seus testes, você pode executá-los executando o comando jest no terminal na raiz do seu projeto. Jest procurará automaticamente por arquivos de teste com os sufixos .test.js ou .spec.js dentro da sua estrutura de pastas de teste e os executará.
 
 <pre class="notranslate">
-<code>jest
-</code>
+<code>jest</code>
 </pre>
 
 ![testeExe](https://github.com/ES2-UFPI/WannaTalk/assets/97709889/28135e00-7296-4964-9ac4-fdd5d7f41324)
@@ -113,8 +112,7 @@ Jest vem com uma ampla gama de opções de configuração, mas geralmente é con
 <pre class="notranslate">
 <code>module.exports = {
   // Configurações personalizadas do Jest
-};
-</code>
+};</code>
 </pre>
 
 
