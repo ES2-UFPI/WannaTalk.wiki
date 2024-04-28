@@ -68,3 +68,33 @@ Após definir sua API usando a especificação OpenAPI, você pode gerar automat
 ### Manutenção da Documentação
 Uma das vantagens do Swagger é que ele mantém a documentação sincronizada com sua API. Sempre que você fizer alterações na sua API, basta atualizar o arquivo de especificação do Swagger e a documentação será atualizada automaticamente. Isso garante que a documentação esteja sempre atualizada e precisa.
 
+
+## Jest
+![jest](https://github.com/ES2-UFPI/WannaTalk/assets/97709889/eb40ce68-9140-47ad-b30b-8825fc67de9b)
+ o Jest é um framework de teste de JavaScript amplamente utilizado para testar aplicações e bibliotecas JavaScript, incluindo aplicações Node.js, React, Vue.js e muito mais. Aqui está uma visão geral de como usar o Jest para escrever e executar testes em um projeto JavaScript.
+
+## Instalação do Jest
+Comece instalando o Jest em seu projeto JavaScript. Você pode instalar o Jest usando npm (Node Package Manager) ou yarn. Por exemplo:
+
+<pre class="notranslate">
+<code>npm install --save-dev jest</code>
+</pre>
+ou
+<pre class="notranslate">
+<code>yarn add --dev jest</code>
+</pre>
+
+## Estrutura de Pastas de Teste
+É uma prática comum organizar os testes em uma pasta separada, por exemplo, __tests__, test ou tests. Dentro dessa pasta, você pode ter subpastas para diferentes partes do seu código, e os arquivos de teste geralmente têm o sufixo .test.js ou .spec.js.
+## Escrevendo Testes
+Com o Jest instalado e a estrutura de pastas configurada, você pode começar a escrever seus testes. Jest fornece funções como test() e expect() para criar e executar testes. Aqui está um exemplo simples de teste em um arquivo math.test.js:
+<pre class="notranslate">
+<code>const { sum } = require('./math');
+
+test('adds 1 + 2 to equal 3', () => {
+  expect(sum(1, 2)).toBe(3);
+});
+</code>
+</pre>
+
+
