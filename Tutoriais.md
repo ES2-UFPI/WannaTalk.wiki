@@ -33,6 +33,7 @@ E depois, verifica-se se a instalação ocorreu como previsto utilizando os coma
 ▷ Felipe felipe
 
 ## Swagger 
+![swaggerLOgo](https://github.com/ES2-UFPI/WannaTalk/assets/97709889/30267173-dc46-4db1-a6df-00d16982ce33)
 ### Introdução
 O Swagger é uma ferramenta popular para documentar APIs RESTful de uma forma clara e fácil de entender. Ele permite que desenvolvedores, clientes e outras partes interessadas compreendam rapidamente como usar sua API, quais endpoints estão disponíveis, quais parâmetros são necessários e quais respostas esperar.
 ### Instalação e Configuração do Swagger
