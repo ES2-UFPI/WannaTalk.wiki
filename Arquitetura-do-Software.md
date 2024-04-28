@@ -50,5 +50,5 @@ A aplicação Web ou Mobile (cliente) se comunicará com o servidor (REST API) a
 | Linguagem de Programação  | JavaScript, Typescript |
 | Front-End  | React, Next.js, Tailwind, Bootstrap, Redux  |
 | Back-End  | Node.js, JSON Web Tokens (JWT), Express, Prisma, HandleBars |
-| Documentação  |Swagger, Sphinx |
+| Documentação  |Swagger|
 |Testes | Jest, Insomnia REST  |
