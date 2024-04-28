@@ -29,7 +29,9 @@ E depois, verifica-se se a instalação ocorreu como previsto utilizando os coma
 É importante ressaltar que as versões estáveis estarão com o identificador  'LTS', as versões com identificador “Current” representam as versões ainda com bugs, mas com as mais recentes funcionalidades. Para download prefira as “LTS”
 
 ## PostgreSQL
+
 ### O que é?
+![postgres-sql](https://github.com/ES2-UFPI/WannaTalk/assets/106578692/cf86eafa-3100-4b08-98ab-e2f94a2e1515)
 
 PostgreSQL é um sistema de gerenciamento de banco de dados relacional de código aberto que utiliza a linguagem SQL (Structured Query Language) para consultar e manipular dados. Ele é altamente respeitado por sua robustez, confiabilidade e recursos avançados. Aqui estão alguns fundamentos:
 
