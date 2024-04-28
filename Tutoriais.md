@@ -71,7 +71,8 @@ Uma das vantagens do Swagger é que ele mantém a documentação sincronizada co
 
 ## Jest
 ![jest](https://github.com/ES2-UFPI/WannaTalk/assets/97709889/eb40ce68-9140-47ad-b30b-8825fc67de9b)
- o Jest é um framework de teste de JavaScript amplamente utilizado para testar aplicações e bibliotecas JavaScript, incluindo aplicações Node.js, React, Vue.js e muito mais. Aqui está uma visão geral de como usar o Jest para escrever e executar testes em um projeto JavaScript.
+
+O Jest é um framework de teste de JavaScript amplamente utilizado para testar aplicações e bibliotecas JavaScript, incluindo aplicações Node.js, React, Vue.js e muito mais. Aqui está uma visão geral de como usar o Jest para escrever e executar testes em um projeto JavaScript.
 
 ## Instalação do Jest
 Comece instalando o Jest em seu projeto JavaScript. Você pode instalar o Jest usando npm (Node Package Manager) ou yarn. Por exemplo:
