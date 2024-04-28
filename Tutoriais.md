@@ -74,7 +74,7 @@ Uma das vantagens do Swagger é que ele mantém a documentação sincronizada co
 
 O Jest é um framework de teste de JavaScript amplamente utilizado para testar aplicações e bibliotecas JavaScript, incluindo aplicações Node.js, React, Vue.js e muito mais. Aqui está uma visão geral de como usar o Jest para escrever e executar testes em um projeto JavaScript.
 
-## Instalação do Jest
+### Instalação do Jest
 Comece instalando o Jest em seu projeto JavaScript. Você pode instalar o Jest usando npm (Node Package Manager) ou yarn. Por exemplo:
 
 <pre class="notranslate">
@@ -85,7 +85,7 @@ ou
 <code>yarn add --dev jest</code>
 </pre>
 
-## Estrutura de Pastas de Teste
+### Estrutura de Pastas de Teste
 É uma prática comum organizar os testes em uma pasta separada, por exemplo, __tests__, test ou tests. Dentro dessa pasta, você pode ter subpastas para diferentes partes do seu código, e os arquivos de teste geralmente têm o sufixo .test.js ou .spec.js.
 ## Escrevendo Testes
 Com o Jest instalado e a estrutura de pastas configurada, você pode começar a escrever seus testes. Jest fornece funções como test() e expect() para criar e executar testes. Aqui está um exemplo simples de teste em um arquivo math.test.js:
@@ -98,4 +98,30 @@ test('adds 1 + 2 to equal 3', () => {
 </code>
 </pre>
 
+### Executando Testes
+Após escrever seus testes, você pode executá-los executando o comando jest no terminal na raiz do seu projeto. Jest procurará automaticamente por arquivos de teste com os sufixos .test.js ou .spec.js dentro da sua estrutura de pastas de teste e os executará.
 
+<pre class="notranslate">
+<code>jest
+</code>
+</pre>
+
+### Configuração Adicional (opcional)
+Jest vem com uma ampla gama de opções de configuração, mas geralmente é configurado automaticamente para a maioria dos casos de uso. No entanto, se você precisar de configuração personalizada, pode criar um arquivo de configuração jest.config.js na raiz do seu projeto e especificar suas opções de configuração lá.
+
+<pre class="notranslate">
+<code>module.exports = {
+  // Configurações personalizadas do Jest
+};
+</code>
+</pre>
+
+
+### Cobertura de Testes (opcional)
+Jest também pode gerar relatórios de cobertura de código, que mostram quantas linhas de código foram testadas. Para gerar um relatório de cobertura, você pode executar o Jest com a opção --coverage.
+<pre class="notranslate">
+<code>
+jest --coverage
+
+</code>
+</pre>
