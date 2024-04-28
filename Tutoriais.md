@@ -14,10 +14,10 @@ Inicialmente, para começar a trabalhar no projeto, é necessário instalar o No
 
 Primeiramente, deve-se checar se o Node.js e o npm já estão instalados executando os seguintes comandos na interface de linha de comando:
 
-<pre>
+<pre class="notranslate">
 <code>node -v</code>
 </pre>
-<pre>
+<pre class="notranslate">
 <code>npm -v</code>
 </pre>
 <br/>
