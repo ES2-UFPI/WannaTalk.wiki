@@ -91,9 +91,8 @@ ou
 Com o Jest instalado e a estrutura de pastas configurada, você pode começar a escrever seus testes. Jest fornece funções como test() e expect() para criar e executar testes. Aqui está um exemplo simples de teste em um arquivo math.test.js:
 <pre class="notranslate">
 <code>const { sum } = require('./math');
-
 test('adds 1 + 2 to equal 3', () => {
-  expect(sum(1, 2)).toBe(3);
+expect(sum(1, 2)).toBe(3);
 });
 </code>
 </pre>
@@ -105,6 +104,8 @@ Após escrever seus testes, você pode executá-los executando o comando jest no
 <code>jest
 </code>
 </pre>
+
+![testeExe](https://github.com/ES2-UFPI/WannaTalk/assets/97709889/28135e00-7296-4964-9ac4-fdd5d7f41324)
 
 ### Configuração Adicional (opcional)
 Jest vem com uma ampla gama de opções de configuração, mas geralmente é configurado automaticamente para a maioria dos casos de uso. No entanto, se você precisar de configuração personalizada, pode criar um arquivo de configuração jest.config.js na raiz do seu projeto e especificar suas opções de configuração lá.
