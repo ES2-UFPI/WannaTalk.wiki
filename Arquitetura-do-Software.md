@@ -48,7 +48,7 @@ A aplicação Web ou Mobile (cliente) se comunicará com o servidor (REST API) a
 |-------------|-------------|
 | Editor de código fonte  |  Visual Studio Code |
 | Linguagem de Programação  | Python |
-| Front-End  | React, Next.JS, Tailwind, Bootstrap, Redux  |
+| Front-End  | React, Next.js, Tailwind, Bootstrap, Redux  |
 | Back-End  | Node.js, JSON Web Tokens (JWT), Express, Prisma, HandleBars |
 | Documentação  |Swagger, Sphinx |
-|Testes | Pytest, Insomnia REST  |
+|Testes | Jest, Insomnia REST  |
