@@ -16,6 +16,7 @@ Primeiramente, deve-se checar se o Node.js e o npm já estão instalados executa
 
 
 `node -v`
+<br/>
 `npm -v `
 
 A versão do npm deve ser maior ou igual a 4.4.0. Se o Node.js ou o npm não tiver sido instalado, pode-se instalá-los com o nvm, que constitui um modo mais seguro de gerenciar as versões do Node. Para o Linux e o OSX, o nvm pode ser instalado com o comando:
