@@ -32,6 +32,9 @@ E depois, verifica-se se a instalação ocorreu como previsto utilizando os coma
 ### O que é?
 Express é um framework web para Node.js, projetado para criar aplicativos da web e APIs de forma rápida e fácil. Ele fornece um conjunto robusto de recursos para lidar com rotas, middleware, manipulação de solicitações e respostas, gerenciamento de sessões, renderização de visualizações, entre outros.
 
+### Middlewares
+São funções que têm acesso ao objeto de solicitação (request), ao objeto de resposta (response) e à próxima função de middleware no ciclo de solicitação-resposta do aplicativo. São de extrema importância para tratamento de requisições e manipulações erros.
+
 ### Instalando express:
 Basta iniciar um projeto node.js e instalar o módulo express utilizando:
 <pre class="notranslation">
