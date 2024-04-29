@@ -49,6 +49,50 @@ Basta iniciar um projeto node.js e instalar o módulo express-handlebars
 <code>npm install express handlebars
 </code></pre>
 
+## Criação de servidor local
+<pre>
+<code>const express = require('express');
+const app = express();
+
+// Middleware para fazer o parse do corpo da solicitação
+app.use(express.json()); // para JSON
+app.use(express.urlencoded({ extended: true })); // para dados de formulário
+
+// Middleware personalizado
+app.use((req, res, next) => {
+    console.log('Middleware personalizado executado');
+    next();
+});
+
+// Rota para lidar com solicitações POST
+app.post('/api/dados', (req, res) => {
+    const { nome, idade } = req.body; // Processa os dados recebidos
+    console.log(`Nome: ${nome}, Idade: ${idade}`);
+    res.send('Dados recebidos com sucesso!');
+});
+
+// Rota de teste
+app.get('/api/teste', (req, res) => {
+    res.send('Rota de teste GET');
+});
+
+// Rota de erro para lidar com rotas não encontradas
+app.use((req, res, next) => {
+    res.status(404).send('Rota não encontrada');
+});
+
+// Middleware de tratamento de erros
+app.use((err, req, res, next) => {
+    console.error(err.stack);
+    res.status(500).send('Erro interno do servidor');
+});
+
+// Inicia o servidor na porta 3000
+app.listen(3000, () => {                                  // É importante que essa seja a última linha de comando
+    console.log('Servidor Express iniciado na porta 3000');
+});
+</code></pre>
+
 ## PostgreSQL
 
 ### O que é?
