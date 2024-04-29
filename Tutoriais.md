@@ -28,6 +28,27 @@ E depois, verifica-se se a instalação ocorreu como previsto utilizando os coma
 
 É importante ressaltar que as versões estáveis estarão com o identificador  'LTS', as versões com identificador “Current” representam as versões ainda com bugs, mas com as mais recentes funcionalidades. Para download prefira as “LTS”
 
+## [Express](https://www.npmjs.com/package/express)
+### O que é?
+Express é um framework web para Node.js, projetado para criar aplicativos da web e APIs de forma rápida e fácil. Ele fornece um conjunto robusto de recursos para lidar com rotas, middleware, manipulação de solicitações e respostas, gerenciamento de sessões, renderização de visualizações, entre outros.
+
+### Instalando express:
+Basta iniciar um projeto node.js e instalar o módulo express utilizando:
+<pre class="notranslation">
+<code>
+npm install express
+</code></pre>
+
+## Handlebars[Handlebars](https://www.npmjs.com/package/express-handlebars)
+### O que é?
+Handlebars é um mecanismo de modelo para JavaScript que permite a geração dinâmica de HTML. Ele é usado principalmente em aplicativos da web para renderizar visualizações do lado do servidor. Sua maior vantagem é a simplicidade de reutilizar códigos em várias partes do projeto sem a adição de várias linhas de código repetitivas.
+
+### Instalando handlebars:
+Basta iniciar um projeto node.js e instalar o módulo express-handlebars
+<pre class="notranslation">
+<code>npm install express handlebars
+</code></pre>
+
 ## PostgreSQL
 
 ### O que é?
