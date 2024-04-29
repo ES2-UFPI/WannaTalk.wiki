@@ -53,6 +53,7 @@ Basta iniciar um projeto node.js e instalar o módulo express-handlebars
 </code></pre>
 
 ## Criação de servidor local
+### Código:
 <pre>
 <code>const express = require('express');
 const app = express();
