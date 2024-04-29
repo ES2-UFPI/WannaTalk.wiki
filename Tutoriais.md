@@ -40,8 +40,18 @@ PostgreSQL é um sistema de gerenciamento de banco de dados relacional de códig
 
 • Confiabilidade e robustez: Conhecido por sua estabilidade e capacidade de lidar com grandes volumes de dados e cargas de trabalho complexas.
 
-### Instalação do PostgreSQL na máquina
+### Instalação do PostgreSQL na máquina[ para integração com Node.js só é necessário o PostgresSQL server e PgAdmin ]
  link da documentação: https://www.postgresql.org/download/
+
+### Criação de servidor local com PgAdmin
+1ª Inicie o PgAdmin
+2º Adicione um Servidor
+3º Preencha em Geral o nome do servidor
+4º Em Conexões no campo:
+--> "Nome do Host/Endereço", insira localhost.
+--> "Porta", insira a porta desejada (padrão: 5432)
+
+5º Em "Autenticação", insira as credenciais de usuário (padrão: postgres) e senha.
 
 ### Integração com Node.js
 Instale o módulo node-postgres: Comece instalando o pacote pg no seu projeto Node.js. Você pode fazer isso usando o npm ou yarn.
