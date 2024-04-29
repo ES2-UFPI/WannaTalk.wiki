@@ -39,7 +39,7 @@ Basta iniciar um projeto node.js e instalar o módulo express utilizando:
 npm install express
 </code></pre>
 
-## Handlebars[Handlebars](https://www.npmjs.com/package/express-handlebars)
+## [Handlebars](https://www.npmjs.com/package/express-handlebars)
 ### O que é?
 Handlebars é um mecanismo de modelo para JavaScript que permite a geração dinâmica de HTML. Ele é usado principalmente em aplicativos da web para renderizar visualizações do lado do servidor. Sua maior vantagem é a simplicidade de reutilizar códigos em várias partes do projeto sem a adição de várias linhas de código repetitivas.
 
