@@ -51,15 +51,134 @@ Na instalação, você verá os seguintes prompts:
 
 Para executar o projeto, deve-se abrir o terminal no diretório do projeto e executa o comando:
 <pre class="notranslate">
-<code>npm run dev
-</code>
+<code>npm run dev</code>
 </pre>
 Acessando o link ```http://localhost:3000``` no navegador é possível ver o componente sendo renderizado na página.
 
 Inicialmente essa é a tela que aparece quando acessar o localhost: 
 
+![next1](https://github.com/ES2-UFPI/WannaTalk/assets/128807465/fa39790b-2067-4f12-8905-87d93bcd1b75)
 
 
+### Criando um Componente Simples
+Dentro da pasta do projeto, deve-se acessar o diretório src. Lá, dentro da pasta app, será criado um arquivo chamado App.js para criar um componente simples:
+```
+import React from 'react';
+
+function App() {
+  return (
+    <div>
+      <h1>Meu Componente React</h1>
+      <p>Bem-vindo ao mundo do React!</p>
+    </div>
+  );
+}
+
+export default App;
+```
+
+### Renderizando o Componente
+Abrir arquivo src/app/page.js e importar o componente App na página inicial:
+```
+import React from 'react';
+import AppComponent from './App';
+
+export default function Home() {
+  return (
+    <main >
+      <div>
+      <h1>Bem-vindo à minha aplicação!</h1>
+    
+      <p>Esta é a página inicial.</p>
+      </div>
+      <div>
+      <AppComponent />
+      </div>
+      
+    </main>
+  );
+}
+```
+O resultado na tela será:
+
+![next2](https://github.com/ES2-UFPI/WannaTalk/assets/128807465/a92589eb-e0ad-4f59-8113-d57851547e6a)
+
+
+## Tailwind
+### Introdução
+O Tailwind CSS é um framework de estilo CSS de código aberto que oferece uma abordagem única para o desenvolvimento web. Em vez de depender de classes CSS pré-definidas dentro do HTML, o Tailwind CSS permite a construção de estilos diretamente no código HTML usando classes utilitárias. Isso significa os estilos podem ser aplicados de forma mais granular e personalizada, sem a necessidade de escrever CSS separado. 
+
+###Instalação
+Na na criação do projeto Next o tailwind já é instalado. 
+###Configuração dos caminhos dos templates:
+Adicionar os caminhos para todos os arquivos de template no arquivo tailwind.config.js. 
+```
+// tailwind.config.js
+module.exports = {
+  content: [
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+};
+
+```
+##Adição das diretivas do Tailwind ao seu CSS global:
+No arquivo globals.css, deve ter as diretivas @tailwind para cada uma das camadas do Tailwind:
+CSS
+```
+/* globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+```
+##Utilização do Tailwind no projeto:
+Utilização das classes utilitárias do Tailwind para estilizar conteúdo.
+ Por exemplo, no arquivo App.js:
+```
+import React from 'react';
+function App() {
+  return (
+    <div className='text-center text-red-500'>
+      <h1>Meu Componente React</h1>
+      <p>Bem-vindo ao mundo do React!</p>
+    </div>
+  );
+}
+export default App;
+```
+ O texto será estilizado através do text-, de forma que ele deverá ficar centralizado e com a cor vermelha quando for executado ```className='text-center text-red-500'```.
+No arquivo Page.js, todo o texto será estilizado através do text-,```className='text-3xl font bold underline'``` o tamanho do texto como 3 vezes maior do que o tamanho padrão```3xl```, a fonte do texto como negrito e terá uma linha de sublinhado sob ele.
+
+```
+import App from "./App";
+
+
+export default function Home() {
+  return (
+    <div > 
+
+   {/* <main className="text-3xl font bold underline"> */}
+    
+    <main className="text-3xl font bold underline">
+      <div>
+        <h1>Bem-vindo a minha aplicação </h1>
+        <p>Esta é a página inicial</p>
+      </div>
+      <div>
+        <App/>
+      </div>
+    </main>
+    </div>
+    
+  );
+}
+```
+![next3](https://github.com/ES2-UFPI/WannaTalk/assets/128807465/10773806-1c63-4bbf-bcd9-d52caefea6ff)
 
 
 ## Bootstrap
