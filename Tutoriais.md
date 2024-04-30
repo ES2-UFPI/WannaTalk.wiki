@@ -127,7 +127,7 @@ module.exports = {
 };
 
 ```
-## Adição das diretivas do Tailwind ao seu CSS global:
+### Adição das diretivas do Tailwind ao seu CSS global:
 No arquivo globals.css, deve ter as diretivas @tailwind para cada uma das camadas do Tailwind:
 CSS
 ```
@@ -136,7 +136,7 @@ CSS
 @tailwind components;
 @tailwind utilities;
 ```
-## Utilização do Tailwind no projeto:
+### Utilização do Tailwind no projeto:
 Utilização das classes utilitárias do Tailwind para estilizar conteúdo.
  Por exemplo, no arquivo App.js:
 ```
