@@ -106,7 +106,7 @@ O resultado na tela será:
 
 ## Tailwind
 ### Introdução
-O Tailwind CSS é um framework de estilo CSS de código aberto que oferece uma abordagem única para o desenvolvimento web. Em vez de depender de classes CSS pré-definidas dentro do HTML, o Tailwind CSS permite a construção de estilos diretamente no código HTML usando classes utilitárias. Isso significa os estilos podem ser aplicados de forma mais granular e personalizada, sem a necessidade de escrever CSS separado. 
+O Tailwind CSS é um framework de estilo CSS de código aberto que oferece uma abordagem diferenciada para o desenvolvimento web. Em vez de depender de classes CSS pré-definidas dentro do HTML, o Tailwind CSS permite a construção de estilos diretamente no código HTML usando classes utilitárias. Isso significa os estilos podem ser aplicados de forma mais granular e personalizada, sem a necessidade de escrever CSS separado. 
 
 ### Instalação
 Na criação do projeto Next o tailwind já é instalado. 
