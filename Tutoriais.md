@@ -108,9 +108,9 @@ O resultado na tela será:
 ### Introdução
 O Tailwind CSS é um framework de estilo CSS de código aberto que oferece uma abordagem única para o desenvolvimento web. Em vez de depender de classes CSS pré-definidas dentro do HTML, o Tailwind CSS permite a construção de estilos diretamente no código HTML usando classes utilitárias. Isso significa os estilos podem ser aplicados de forma mais granular e personalizada, sem a necessidade de escrever CSS separado. 
 
-###Instalação
-Na na criação do projeto Next o tailwind já é instalado. 
-###Configuração dos caminhos dos templates:
+### Instalação
+Na criação do projeto Next o tailwind já é instalado. 
+### Configuração dos caminhos dos templates:
 Adicionar os caminhos para todos os arquivos de template no arquivo tailwind.config.js. 
 ```
 // tailwind.config.js
@@ -127,7 +127,7 @@ module.exports = {
 };
 
 ```
-##Adição das diretivas do Tailwind ao seu CSS global:
+## Adição das diretivas do Tailwind ao seu CSS global:
 No arquivo globals.css, deve ter as diretivas @tailwind para cada uma das camadas do Tailwind:
 CSS
 ```
@@ -136,7 +136,7 @@ CSS
 @tailwind components;
 @tailwind utilities;
 ```
-##Utilização do Tailwind no projeto:
+## Utilização do Tailwind no projeto:
 Utilização das classes utilitárias do Tailwind para estilizar conteúdo.
  Por exemplo, no arquivo App.js:
 ```
@@ -178,6 +178,8 @@ export default function Home() {
   );
 }
 ```
+O resultado após a estilização será:
+
 ![next3](https://github.com/ES2-UFPI/WannaTalk/assets/128807465/10773806-1c63-4bbf-bcd9-d52caefea6ff)
 
 
