@@ -28,6 +28,199 @@ E depois, verifica-se se a instalação ocorreu como previsto utilizando os coma
 
 É importante ressaltar que as versões estáveis estarão com o identificador  'LTS', as versões com identificador “Current” representam as versões ainda com bugs, mas com as mais recentes funcionalidades. Para download prefira as “LTS”
 
+## Bootstrap
+### Introdução
+Bootstrap é um framework front-end que fornece estruturas de CSS para a criação de sites e aplicações responsivas de forma rápida e simples. Além disso, pode lidar com sites de desktop e páginas de dispositivos móveis da mesma forma. Originalmente foi criado para o Twitter, atualmente é um dos projetos open source mais populares do mundo. Os nossos motivos para utilizar este framework são a facilidade de criação de componentes que ele oferece, além de sua enorme popularidade no mercado.
+
+### Instalação
+Para instalar o BootStrap, você precisa ter o Node.js em seu sistema. Uma maneira de baixá-lo é pelo terminal, com o comando “npm install bootstrap”.
+
+### Importando BootStrap
+Com o BootStrap instalado no seu projeto, tudo que precisamos para importá-lo é de um arquivo chamado index.html. Nele, depois da tag head devemos escrever:
+```
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+```
+E pronto, agora já podemos usar componentes BootStrap à vontade.
+
+### Exemplo de BootStrap
+Rodando esse html:
+```
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    	integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    	integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    	crossorigin="anonymous"></script>
+	<title>Exemplo Bootstrap</title>
+</head>
+
+<body>
+	<nav class="navbar navbar-expand-lg navbar-light bg-light navbar-dark bg-dark">
+    	<a class="navbar-brand mx-4" href="#">Hello</a>
+
+    	<div class="collapse navbar-collapse " id="navbarSupportedContent">
+        	<ul class="navbar-nav mr-auto">
+            	<li class="nav-item">
+                	<a class="nav-link" href="#">Home</a>
+            	</li>
+            	<li class="nav-item">
+                	<a class="nav-link" href="#">Quem somos?</a>
+            	</li>
+        	</ul>
+    	</div>
+	</nav>
+
+	<div class="container">
+    	<div class="mt-3">
+        	<h1>Olá mundo</h1>
+    	</div>
+    	<div class="mb-3">
+        	<label for="exampleFormControlInput1" class="form-label">Email</label>
+        	<input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+    	</div>
+    	<div class="mb-3">
+        	<label for="exampleFormControlTextarea1" class="form-label">O que mais gostou no Bootstrap?</label>
+        	<textarea class="form-control" id="exampleFormControlTextarea1" rows="4"></textarea>
+    	</div>
+    	<div class="mb-3">
+        	<button type="button" class="btn btn-primary">Enviar</button>
+        	<button type="button" class="btn btn-danger">Voltar</button>
+    	</div>
+
+	</div>
+</body>
+
+</html>
+```
+Podemos ter um site com componentes de BootStrap. Entre eles estão: o navbar, que é o cabeçalho do site; o label, que serve para guardar os espaços onde o usuário escreve; button, que trabalha com botões.
+
+Imagem do resultado final:
+![BootStrap](https://github.com/ES2-UFPI/WannaTalk/assets/146346649/c2c78038-e5cb-4c11-ab25-e787585e8278)
+
+## Redux
+### Introdução
+O Redux é uma biblioteca que foi criada baseada na arquitetura Flux, do Facebook, para resolver problemas de prop drilling (usar os props para compartilhar informações entre um componente muito acima e um muito abaixo na cadeia de componentes) do React. Apesar disso, ele também pode ser usado com outras aplicações Js. Ele possui alguns termos principais: a View, as Actions, os Dispatcher, os Reducers e o Store. Em resumo, a View é onde todos os componentes React são adicionados; As Actions são ações que devem ser disparadas quando algo deva ser mudado no estado global;  Os Reducers são 'pedaços' do estado, nos permitindo saber o valor atual do estado e também saber o que deve ser mudado de acordo com cada Action; o Store é o estado; Os Dispatcher permitem enviar ações.
+
+![redux](https://github.com/ES2-UFPI/WannaTalk/assets/146346649/e8bfa905-a5df-4f2f-9373-bc6aa7d0d895)
+
+### Instalação
+Para instalar o Redux, é necessário ter o Node.js em seu sistema. Uma maneira de baixá-lo é pelo terminal, com o comando “npm install redux react-redux”. Além disso, como vamos usá-lo integrado com o React, vamos precisar que ele esteja instalado também.
+
+### Exemplo de Código com Redux
+Para exemplificar o funcionamento do redux, vamos criar um código para um contador. No terminal, vamos rodar o comando “npx create-react-app contador-redux”, que vai criar um app React. Depois disso, vamos rodar o comando “npm install redux react-redux”. 
+Agora, vamos implementar os primeiros componentes do redux. Como a view é onde adicionamos os componentes React, vamos colocá-las no arquivo “src/App.js”.
+```
+import './App.css';
+
+function App({ contador }) {
+  return (
+	<div className="App">
+  	Contador: {contador}
+	</div>
+  );
+}
+
+export default App;
+```
+Para implementar as actions, deveremos criar uma pasta “actions” e lá dentro criar um arquivo chamado “contador.js”. Neste arquivo escreveremos nossas actions, que funcionam como funções que retornam um objeto contando um type e, caso precisássemos passar um valor nessa ação, poderíamos adicionar um payload nesse objeto.
+```
+export const INCREMENTAR = 'CONTADOR::INCREMENTAR';
+export const DECREMENTAR = CONTADOR::'DECREMENTAR';
+
+export const incrementarContador = () => ({
+  type: INCREMENTAR
+});
+
+export const decrementarContador = () => ({
+  type: DECREMENTAR
+})
+```
+Para implementar os reducers, deveremos criar uma pasta “reducer” e lá dentro criar um arquivo chamado “contador.js”. Nela vamos colocar nossos reducers, funções que recebem 2 valores, um é o estado atual dessa parte do estado global, o que chamamos de state, e o outro é a Action que vamos enviar para ele, que chamamos de action mesmo. O retorno do Redux Sempre deve ser o estado atual, pois é o retorno que o estado global utiliza para poder concatenar essas partes dos estados. Também precisamos dar um valor inicial ao estado, pois o valor inicial dele não pode ser undefined, por isso criamos uma constante initialState, pois caso o state não tenha um valor inicial, ele terá o valor dessa constante.
+```
+import { INCREMENTAR, DECREMENTAR } from '../actions/contador';
+
+const initialState = {
+  contador: 0
+}
+
+const contadorReducer = (state = initialState, action) => {
+  switch (action.type) {
+	case INCREMENTAR:
+  	return {
+    	...state,
+    	contador: state.contador + 1,
+  	};
+	case DECREMENTAR:
+  	return {
+    	...state,
+    	contador: state.contador - 1,
+  	};
+	default:
+  	return state;
+  }
+};
+
+export default contadorReducer;
+```
+Para criarmos o Store, precisaremos criar uma pasta chamada store e criar um arquivo “index.js” nela. Lá, importaremos algumas funções do redux, O createStore, que cria o nosso estado global, e o combineReducers , que concatena quantos Reducers quisermos em um só estado global. Nosso estado global agora está criado e será exportado dentro dessa constante store, mas para que a nossa aplicação fique ciente dela, precisamos prover esse Store. Para isso, adicionaremos algumas linhas de código em “src/index.js”.
+```
+import React from 'react';
+import ReactDOM from 'react-dom';
+import './index.css';
+import App from './App';
+import reportWebVitals from './reportWebVitals';
+import { Provider } from "react-redux";
+import store from "./store";
+
+ReactDOM.render(
+  <React.StrictMode>
+	<Provider store={store}>
+  	<App />
+	</Provider>
+  </React.StrictMode>,
+  document.getElementById("root")
+);
+
+// If you want to start measuring performance in your app, pass a function
+// to log results (for example: reportWebVitals(console.log))
+// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
+reportWebVitals();
+```
+Por fim, para trabalharmos com os Dispatchers, usaremos mais algumas funções do redux em “src/App.js”: A função connect, que conecta os estados e os dispatchers ao componente; A função mapDispatchToProps, que recebe como parâmetro a função dispatch, que nos permite enviar a ação como falamos anteriormente. As duas funções normalmente retornam um objeto e ele pode ser recuperado via props no próprio componente que utilizamos dentro do connect, ou seja, como temos o contador dentro do objeto do retorno do mapStateToProps e incrementar e decrementar dentro do objeto de retorno do mapDispatchToProps, todos eles estão disponíveis via props no componente.
+```
+import './App.css';
+import { connect } from 'react-redux'
+import { decrementarContador, incrementarContador } from './actions/contador';
+
+function App({ contador, incrementar, decrementar }) {
+  return (
+	<>
+  	<div className="App">Contador: {contador}</div>
+  	<button onClick={incrementar}>Incrementar</button>
+  	<button onClick={decrementar}>Decrementar</button>
+	</>
+  );
+}
+
+const mapStateToProps = state => ({
+  contador: state.contadorReducer.contador,
+});
+
+const mapDispatchToProps = (dispatch) => ({
+  incrementar: () => dispatch(incrementarContador()),
+  decrementar: () => dispatch(decrementarContador()),
+});
+
+export default connect(mapStateToProps, mapDispatchToProps)(App);
+```
+
 ## [Express](https://www.npmjs.com/package/express)
 ### O que é?
 Express é um framework web para Node.js, projetado para criar aplicativos da web e APIs de forma rápida e fácil. Ele fornece um conjunto robusto de recursos para lidar com rotas, middleware, manipulação de solicitações e respostas, gerenciamento de sessões, renderização de visualizações, entre outros.
