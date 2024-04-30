@@ -27,6 +27,40 @@ A versão do npm deve ser maior ou igual a 4.4.0. Se o Node.js ou o npm não tiv
 E depois, verifica-se se a instalação ocorreu como previsto utilizando os comandos citados anteriormente
 
 É importante ressaltar que as versões estáveis estarão com o identificador  'LTS', as versões com identificador “Current” representam as versões ainda com bugs, mas com as mais recentes funcionalidades. Para download prefira as “LTS”
+## Next.js
+### Introdução
+O Next.js é um framework para React que otimiza o desenvolvimento de aplicações web. Ele oferece diversas funcionalidades como renderização do lado do servidor (SSR), pré-renderização estática. Com sua renderização no servidor, o tempo de carregamento é aprimorado, melhorando a experiência do usuário, enquanto a pré-renderização estática, excelente para SEO e desempenho, gera páginas estáticas no momento da construção. Além disso, o Next.js simplifica o roteamento e oferece suporte a CSS Modules e Styled Components.
+
+### Instalação
+Para começar, é necessário instalar o Next.js no projeto. No Visual Studio deve ser aberto o terminal na pasta onde o projeto será criado e executar o seguinte comando:
+<pre class="notranslate">
+<code>npx create-next-app nome-do-projeto</code>
+</pre>
+
+Na instalação, você verá os seguintes prompts:
+```
+- Would you like to use TypeScript? No / Yes
+- Would you like to use ESLint? No / Yes
+- Would you like to use Tailwind CSS? No / Yes
+- Would you like to use `src/` directory? No / Yes
+- Would you like to use App Router? (recommended) No / Yes
+- Would you like to customize the default import alias (@/*)? No / Yes
+- What import alias would you like configured? @/*
+```
+### Executando o projeto
+
+Para executar o projeto, deve-se abrir o terminal no diretório do projeto e executa o comando:
+<pre class="notranslate">
+<code>npm run dev
+</code>
+</pre>
+Acessando o link ```http://localhost:3000``` no navegador é possível ver o componente sendo renderizado na página.
+
+Inicialmente essa é a tela que aparece quando acessar o localhost: 
+
+
+
+
 
 ## Bootstrap
 ### Introdução
