@@ -152,7 +152,7 @@ function App() {
 export default App;
 ```
  O texto será estilizado através do text-, de forma que ele deverá ficar centralizado e com a cor vermelha quando for executado ```className='text-center text-red-500'```.
-No arquivo Page.js, todo o texto será estilizado através do text-,```className='text-3xl font bold underline'``` o tamanho do texto como 3 vezes maior do que o tamanho padrão```3xl```, a fonte do texto como negrito e terá uma linha de sublinhado sob ele.
+No arquivo Page.js, todo o texto será estilizado através do text-,```className='text-3xl font-bold underline'``` o tamanho do texto como 3 vezes maior do que o tamanho padrão```3xl```, a fonte do texto como negrito e terá uma linha de sublinhado sob ele.
 
 ```
 import App from "./App";
@@ -180,7 +180,8 @@ export default function Home() {
 ```
 O resultado após a estilização será:
 
-![next3](https://github.com/ES2-UFPI/WannaTalk/assets/128807465/10773806-1c63-4bbf-bcd9-d52caefea6ff)
+![next3](https://github.com/ES2-UFPI/WannaTalk/assets/128807465/64b8d621-b4c2-49b8-ba7e-3b46ba340e29)
+
 
 
 ## Bootstrap
