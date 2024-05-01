@@ -9,7 +9,7 @@ Tutoriais em vídeo disponíveis:
 
 ▷ [Nextjs e Tailwind](https://drive.google.com/file/d/1N_e2EFm8hRyQRozCqGYsKvja4Y5CFos8/view?usp=sharing) - Jordana França
 
-▷ [Swagger, Jest e Insomnia] (https://youtu.be/Mng-kBoAv2M)
+▷ [Swagger, Jest e Insomnia] (https://youtu.be/Mng-kBoAv2M) - Jhonnatas Ribeiro
 
 # Páginas
 
