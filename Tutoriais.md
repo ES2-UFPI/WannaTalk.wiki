@@ -7,7 +7,7 @@ Tutoriais em vídeo disponíveis:
 
 ▷ [Tutorial Redux](https://youtu.be/-UVgxvrGG0I) - Enzo Leal
 
-▷ Link3
+▷ [Nextjs e Tailwind](https://drive.google.com/file/d/1N_e2EFm8hRyQRozCqGYsKvja4Y5CFos8/view?usp=sharing) - Jordana França
 
 # Páginas
 
