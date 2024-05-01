@@ -3,7 +3,9 @@ Tutoriais em vídeo disponíveis:
 
 ▷ [Node.Js - Utilizando Express, Handlebars e BodyParser](https://youtu.be/YLXOiTG2LKQ) - Felipe Moura
 
-▷ Link2
+▷ [Tutorial BootStrap](https://youtu.be/WLqIIDjjIQU) - Enzo Leal
+
+▷ [Tutorial Redux](https://youtu.be/-UVgxvrGG0I) - Enzo Leal
 
 ▷ Link3
 
