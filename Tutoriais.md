@@ -11,7 +11,7 @@ Tutoriais em vídeo disponíveis:
 
 ▷ [Swagger, Jest e Insomnia - Jhonnatas Ribeiro](https://www.youtube.com/watch?v=Mng-kBoAv2M&ab_channel=JhonnatasRibeiro)
 
-▷ [Persistência de dados utilizando Prisma ORM - Felipe Moura](https://youtu.be/ynyaZOELeWI)
+▷ [Persistência de dados utilizando Prisma ORM](https://youtu.be/ynyaZOELeWI) - Felipe Moura
 
 # Páginas
 
