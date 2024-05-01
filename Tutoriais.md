@@ -9,7 +9,7 @@ Tutoriais em vídeo disponíveis:
 
 ▷ [Nextjs e Tailwind](https://drive.google.com/file/d/1N_e2EFm8hRyQRozCqGYsKvja4Y5CFos8/view?usp=sharing) - Jordana França
 
-▷ [Swagger, Jest e Insomnia - Jhonnatas Ribeiro](https://www.youtube.com/watch?v=Mng-kBoAv2M&ab_channel=JhonnatasRibeiro)
+▷ [Swagger, Jest e Insomnia ](https://www.youtube.com/watch?v=Mng-kBoAv2M&ab_channel=JhonnatasRibeiro) - Jhonnatas Ribeiro
 
 ▷ [Persistência de dados utilizando Prisma ORM](https://youtu.be/ynyaZOELeWI) - Felipe Moura
 
