@@ -690,3 +690,145 @@ jest --coverage
 
 </code>
 </pre>
+
+
+## Prisma
+![0_VLLYS8MznQJXq-1_](https://github.com/ES2-UFPI/WannaTalk/assets/97709889/a8c8fad5-416a-4a75-bf85-6618b72f57ef)
+
+
+O Prisma é uma ferramenta moderna de mapeamento objeto-relacional (ORM) e camada de banco de dados para Node.js e TypeScript. Ele simplifica o acesso e a manipulação de bancos de dados relacionais, oferecendo uma interface de programação de aplicativos (API) intuitiva e tipada para interagir com o banco de dados. Aqui está uma visão geral do uso do Prisma e da persistência de dados:
+
+### Definição de Modelo de Dados
+Antes de começar a usar o Prisma, você precisa definir o modelo de dados da sua aplicação. Isso inclui a estrutura das tabelas do banco de dados, os tipos de dados de cada coluna e os relacionamentos entre as tabelas. O Prisma usa uma linguagem de modelagem de dados chamada Prisma Schema Language para definir o modelo de dados.
+
+### Configuração do Prisma 
+Após definir o modelo de dados, você precisa configurar o Prisma para conectar-se ao seu banco de dados. Isso envolve a configuração de um arquivo `schema.prisma`, onde você especifica os detalhes de conexão do banco de dados, como o tipo de banco de dados, a URL de conexão e outras opções de configuração.
+
+### Geração de Prisma Client
+ Com o modelo de dados definido e o Prisma configurado, você pode gerar o Prisma Client, que é uma biblioteca de cliente gerada automaticamente pelo Prisma com base no seu modelo de dados. O Prisma Client fornece métodos e consultas tipadas para acessar e manipular os dados do banco de dados de forma segura e eficiente.
+
+``Exemplos de Uso do Prisma para Persistência de DadoS``
+
+### Definição do Modelo de Dados
+  
+
+<pre class="notranslate">
+<code>
+prisma
+   model User {
+     id        Int      @id @default(autoincrement())
+     email     String   @unique
+     name      String?
+     posts     Post[]
+   }
+
+   model Post {
+     id        Int      @id @default(autoincrement())
+     title     String
+     content   String
+     author    User     @relation(fields: [authorId], references: [id])
+     authorId  Int
+   }
+</code>
+</pre>
+
+
+2. **Configuração do Prisma**:
+   
+<pre class="notranslate">
+<code>
+prisma
+   datasource db {
+     provider = "postgresql"
+     url      = env("DATABASE_URL")
+   }
+
+   generator client {
+     provider = "prisma-client-js"
+   }
+</code>
+</pre>
+
+
+### Geração do Prisma Client
+   
+   Após definir o modelo de dados e configurar o Prisma, você pode gerar o Prisma Client executando o seguinte comando no terminal:
+
+   <pre class="notranslate">
+<code>
+npx prisma generate
+</code>
+</pre>
+   
+### Operações CRUD com o Prisma Client
+   
+
+<pre class="notranslate">
+<code>
+javascript
+   const { PrismaClient } = require('@prisma/client');
+   const prisma = new PrismaClient();
+
+   // Criar um novo usuário
+   const newUser = await prisma.user.create({
+     data: {
+       email: 'example@example.com',
+       name: 'John Doe'
+     }
+   });
+
+   // Consultar todos os usuários
+   const allUsers = await prisma.user.findMany();
+
+   // Atualizar um usuário existente
+   const updatedUser = await prisma.user.update({
+     where: { id: 1 },
+     data: { name: 'Jane Doe' }
+   });
+
+   // Excluir um usuário
+   const deletedUser = await prisma.user.delete({
+     where: { id: 1 }
+   });
+</code>
+</pre>
+
+5. **Migrações de Banco de Dados com Prisma Migrate**:
+   
+<pre class="notranslate">
+<code>
+npx prisma migrate dev
+</code>
+</pre>
+
+### Tratamento de Relacionamentos
+
+
+<pre class="notranslate">
+<code>
+javascript
+   // Consultar todos os posts de um usuário específico
+   const userWithPosts = await prisma.user.findUnique({
+     where: { id: 1 },
+     include: { posts: true }
+   });
+
+   // Criar um novo post para um usuário existente
+   const newPost = await prisma.post.create({
+     data: {
+       title: 'New Post',
+       content: 'This is a new post',
+       authorId: 1
+     }
+   });
+</code>
+</pre>
+   
+### Operações CRUD (Create, Read, Update, Delete)
+ Com o Prisma Client gerado, você pode realizar operações CRUD no banco de dados usando métodos fornecidos pelo Prisma Client. Por exemplo, você pode criar novos registros, consultar dados existentes, atualizar registros existentes e excluir registros do banco de dados de forma simples e intuitiva.
+
+### Migrações de Banco de Dados
+À medida que sua aplicação evolui e o modelo de dados muda, você pode precisar atualizar o esquema do banco de dados para refletir essas alterações. O Prisma oferece suporte a migrações de banco de dados, permitindo que você versione e aplique alterações no esquema do banco de dados de forma controlada e segura.
+
+### Tratamento de Relacionamentos
+O Prisma simplifica o tratamento de relacionamentos entre tabelas do banco de dados, fornecendo métodos para acessar e manipular dados relacionados de forma fácil e segura. Ele oferece suporte a relacionamentos um-para-um, um-para-muitos e muitos-para-muitos, permitindo que você modele relações complexas entre os dados da sua aplicação.
