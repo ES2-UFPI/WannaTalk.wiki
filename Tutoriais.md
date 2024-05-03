@@ -1,17 +1,17 @@
 # Videos
 Tutoriais em vídeo disponíveis:
 
-## ▷ [Node.Js - Utilizando Express, Handlebars e BodyParser](https://youtu.be/YLXOiTG2LKQ) - Felipe Moura
+### ▷ [Node.Js - Utilizando Express, Handlebars e BodyParser](https://youtu.be/YLXOiTG2LKQ) - Felipe Moura
 
-## ▷ [Tutorial BootStrap](https://youtu.be/WLqIIDjjIQU) - Enzo Leal
+### ▷ [Tutorial BootStrap](https://youtu.be/WLqIIDjjIQU) - Enzo Leal
 
-## ▷ [Tutorial Redux](https://youtu.be/-UVgxvrGG0I) - Enzo Leal
+### ▷ [Tutorial Redux](https://youtu.be/-UVgxvrGG0I) - Enzo Leal
 
-## ▷ [Nextjs e Tailwind](https://drive.google.com/file/d/1N_e2EFm8hRyQRozCqGYsKvja4Y5CFos8/view?usp=sharing) - Jordana França
+### ▷ [Nextjs e Tailwind](https://drive.google.com/file/d/1N_e2EFm8hRyQRozCqGYsKvja4Y5CFos8/view?usp=sharing) - Jordana França
 
-## ▷ [Swagger, Jest e Insomnia ](https://www.youtube.com/watch?v=Mng-kBoAv2M&ab_channel=JhonnatasRibeiro) - Jhonnatas Ribeiro
+### ▷ [Swagger, Jest e Insomnia ](https://www.youtube.com/watch?v=Mng-kBoAv2M&ab_channel=JhonnatasRibeiro) - Jhonnatas Ribeiro
 
-## ▷ [Persistência de dados utilizando Prisma ORM](https://youtu.be/ynyaZOELeWI) - Felipe Moura
+### ▷ [Persistência de dados utilizando Prisma ORM](https://youtu.be/ynyaZOELeWI) - Felipe Moura
 
 # Páginas
 
