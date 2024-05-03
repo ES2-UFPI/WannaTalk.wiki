@@ -1,5 +1,5 @@
 # Videos
-Tutoriais em vídeo disponíveis:
+## Tutoriais em vídeo disponíveis:
 
 ### ▷ [Node.Js - Utilizando Express, Handlebars e BodyParser](https://youtu.be/YLXOiTG2LKQ) - Felipe Moura
 
