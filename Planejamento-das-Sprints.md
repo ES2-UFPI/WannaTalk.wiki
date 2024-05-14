@@ -32,7 +32,7 @@
 | Criar rota de perfil do roteiro (visualização) |   | [Issue #6](https://github.com/ES2-UFPI/WannaTalk/issues/6)   | | Felipe | [  ] |
 | Criar rota página inicial                      |   | [Issue #20](https://github.com/ES2-UFPI/WannaTalk/issues/20) | | | [  ] |
 | Criar tela de criação de roteiro               |   | [Issue #7](https://github.com/ES2-UFPI/WannaTalk/issues/7)   | | | [  ] |
-| Criar tela de exibição de pesquisa de roteiros |   | [Issue #3](https://github.com/ES2-UFPI/WannaTalk/issues/3)   | | Jordana | [  ] |
+| Criar tela de exibição de pesquisa de roteiros |  Tela com os resultados da pesquisa de roteiro | [Issue #3](https://github.com/ES2-UFPI/WannaTalk/issues/3)   | | Jordana | [  ] |
 | Criar tela de perfil do roteiro (visualização) |   | [Issue #5](https://github.com/ES2-UFPI/WannaTalk/issues/5)   | | Jordana | [  ] |
 | Criar rota de criação de roteiro               |   | [Issue #8](https://github.com/ES2-UFPI/WannaTalk/issues/8)   | | | [  ] |
 | Criar tela de prática de roteiro               |   | [Issue #9](https://github.com/ES2-UFPI/WannaTalk/issues/9)   | | | [  ] |
