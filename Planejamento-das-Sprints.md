@@ -47,10 +47,28 @@
 | Definir prompts que serão enviados e testar    |   | [Issue #18](https://github.com/ES2-UFPI/WannaTalk/issues/18) | | | [  ] | 
 
 
+# Avaliação do Desempenho
+
+| Membro   | Desempenho | Avaliação |
+|----------|------------|-----------|
+| Felipe Moura         |  ???           |     ???      |
+| Jordana França         |  ???           |     ???      |
+| Enzo Leal         |  ???           |     ???      |
+| Francisco Jhonnatas         |  ???           |     ???      |
 
 
+#Sprint Review
+* Planejado
+...
 
+* Implementado
+...
 
+* Sprint Retrospective
+Problemas
+...
+Ações
+...
 
 
 
