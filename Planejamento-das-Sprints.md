@@ -59,15 +59,21 @@
 
 #Sprint Review
 * Planejado
+
 ...
 
 * Implementado
+
 ...
 
 * Sprint Retrospective
+
 Problemas
+
 ...
+
 Ações
+
 ...
 
 
