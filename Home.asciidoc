@@ -10,4 +10,4 @@ Bem-vindo(a) à Wiki do projeto WannaTalk?: uma aplicação voltada para aperfei
 
 ▷ https://docs.google.com/spreadsheets/d/1zIJsmrL0AQKLPdb-zdJ9SVELM24gK7jf4iNl14YXvQ8/edit?usp=sharing[Backlog da aplicação]
 
-▷ Planejamento Sprints
+▷ https://github.com/ES2-UFPI/WannaTalk/wiki/Planejamento-das-Sprints[Planejamento Sprints]
