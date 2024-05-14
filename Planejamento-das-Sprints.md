@@ -30,12 +30,12 @@
 |--------------|-----------|--------|--------|-------------|------------|
 | Rota para exibição de pesquisa de roteiros     |   | [Issue #4](https://github.com/ES2-UFPI/WannaTalk/issues/4)   | | Felipe | [  ] |
 | Criar rota de perfil do roteiro (visualização) |   | [Issue #6](https://github.com/ES2-UFPI/WannaTalk/issues/6)   | | Felipe | [  ] |
-| Criar rota página inicial                      |   | [Issue #20](https://github.com/ES2-UFPI/WannaTalk/issues/20) | | | [  ] |
-| Criar tela de criação de roteiro               |   | [Issue #7](https://github.com/ES2-UFPI/WannaTalk/issues/7)   | | | [  ] |
+| Criar rota página inicial                      |   | [Issue #20](https://github.com/ES2-UFPI/WannaTalk/issues/20) | | Enzo | [  ] |
+| Criar tela de criação de roteiro               |   | [Issue #7](https://github.com/ES2-UFPI/WannaTalk/issues/7)   | | Enzo | [  ] |
 | Criar tela de exibição de pesquisa de roteiros |  Tela com os resultados da pesquisa de roteiro | [Issue #3](https://github.com/ES2-UFPI/WannaTalk/issues/3)   | | Jordana | [  ] |
 | Criar tela de perfil do roteiro (visualização) |   | [Issue #5](https://github.com/ES2-UFPI/WannaTalk/issues/5)   | | Jordana | [  ] |
 | Criar rota de criação de roteiro               |   | [Issue #8](https://github.com/ES2-UFPI/WannaTalk/issues/8)   | | | [  ] |
-| Criar tela de prática de roteiro               |   | [Issue #9](https://github.com/ES2-UFPI/WannaTalk/issues/9)   | | | [  ] |
+| Criar tela de prática de roteiro               |   | [Issue #9](https://github.com/ES2-UFPI/WannaTalk/issues/9)   | | Enzo | [  ] |
 | Criar rota de prática de roteiro               |   | [Issue #10](https://github.com/ES2-UFPI/WannaTalk/issues/10) | | Felipe  | [  ] |
 | Sistema para exbir áudio da voz do agente      |   | [Issue #11](https://github.com/ES2-UFPI/WannaTalk/issues/11) | | | [  ] |
 | Sistema de entrada de aúdio do usuário         |   | [Issue #12](https://github.com/ES2-UFPI/WannaTalk/issues/12) | | | [  ] |
