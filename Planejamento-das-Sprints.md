@@ -12,7 +12,7 @@
 |------------|--------|
 | Data de início  | 14/05/2024|
 | Data de término | 28/05/2024|
-| Total de pontos | 21 pontos|
+| Total de pontos | 33 pontos|
 | Duração | 14 dias |
 | Líder | Felipe Moura |
 
