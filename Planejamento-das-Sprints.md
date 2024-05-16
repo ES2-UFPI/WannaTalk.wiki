@@ -28,22 +28,22 @@
 # História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada |
 |--------------|-----------|--------|--------|-------------|------------|
-| Rota para exibição de pesquisa de roteiros     |   | [Issue #4](https://github.com/ES2-UFPI/WannaTalk/issues/4)   | | Felipe | [  ] |
-| Criar rota de perfil do roteiro (visualização) |   | [Issue #6](https://github.com/ES2-UFPI/WannaTalk/issues/6)   | | Felipe | [  ] |
-| Criar rota página inicial                      |   | [Issue #20](https://github.com/ES2-UFPI/WannaTalk/issues/20) |  |  | [  ] |
+| Rota para exibição de pesquisa de roteiros     | Rota que enviará os resultados da seleção a partir da pesquisa feita pelo usuário  | [Issue #4](https://github.com/ES2-UFPI/WannaTalk/issues/4)   | 2 | Felipe | [  ] |
+| Criar rota de perfil do roteiro (visualização) | Rota que enviará os dados, da tabela roteiro, correspondentes ao roteiro visualizado, bem como linkamento com o perfil do autor do roteiro | [Issue #6](https://github.com/ES2-UFPI/WannaTalk/issues/6)   | 2 | Felipe | [  ] |
+| Criar rota página inicial                      |  | [Issue #20](https://github.com/ES2-UFPI/WannaTalk/issues/20) |  |  | [  ] |
 | Criar tela de criação de roteiro               | Tela para preenchimento de todas as informações necessárias para realizar a prática do roteiro, bem como exibi-lo  | [Issue #7](https://github.com/ES2-UFPI/WannaTalk/issues/7)   | 2 | Enzo | [  ] |
 | Criar tela de exibição de pesquisa de roteiros |  Tela com os resultados da pesquisa de roteiro | [Issue #3](https://github.com/ES2-UFPI/WannaTalk/issues/3)   | 3 | Jordana | [  ] |
 | Criar tela de perfil do roteiro (visualização) | Tela com a descrição do roteiro e ações como compartilhar, avaliar, praticar.| [Issue #5](https://github.com/ES2-UFPI/WannaTalk/issues/5)   | 3 | Jordana | [  ] |
 | Criar rota de criação de roteiro               |   | [Issue #8](https://github.com/ES2-UFPI/WannaTalk/issues/8)   | | | [  ] |
 | Criar tela de prática de roteiro               | Tela onde o usuário poderá praticar o roteiro escolhido completamente, intuitivo e acessível a diferentes línguas | [Issue #9](https://github.com/ES2-UFPI/WannaTalk/issues/9)   | 5 | Enzo | [  ] |
-| Criar rota de prática de roteiro               |   | [Issue #10](https://github.com/ES2-UFPI/WannaTalk/issues/10) | | Felipe  | [  ] |
+| Criar rota de prática de roteiro               | Rota onde o usuário poderá praticar o roteiro escolhido completamente, é importante que os momentos de fala ocorram precisamente e que o momento de fala do usuário seja captado por voz e verificado o que foi captado da sua voz e o que era pra ser dito | [Issue #10](https://github.com/ES2-UFPI/WannaTalk/issues/10) | 4 | Felipe  | [  ] |
 | Sistema para exbir áudio da voz do agente      |   | [Issue #11](https://github.com/ES2-UFPI/WannaTalk/issues/11) | | | [  ] |
 | Sistema de entrada de aúdio do usuário         |   | [Issue #12](https://github.com/ES2-UFPI/WannaTalk/issues/12) | | | [  ] |
 | Criar tela de configuração do chat             | Tela com um formulário para configurar o chat, através do  preenchimento de informações como idioma, contexto e agente que narrará.  | [Issue #13](https://github.com/ES2-UFPI/WannaTalk/issues/13) | 3 | Jordana | [  ] |
-| Rota para configuração do chat                 |   | [Issue #14](https://github.com/ES2-UFPI/WannaTalk/issues/14) | | Felipe  | [  ] |
+| Rota para configuração do chat                 | Rota que deverá tratar os dados recolhidos e enviar para a nova conversa que se iniciará, utilizando as informações para gerar um prompt para a IA responder em determinados parâmetros | [Issue #14](https://github.com/ES2-UFPI/WannaTalk/issues/14) | 4 | Felipe  | [  ] |
 | Tela de conversa com agente virtual por chat   | Tela com a exibição do diálogo entre o agente e o usuário, o usuário pode enviar mensagens por texto e por voz. | [Issue #15](https://github.com/ES2-UFPI/WannaTalk/issues/15) | 5 | Jordana | [  ] |
-| Rota de conversa com agente virtual por chat   |   | [Issue #16](https://github.com/ES2-UFPI/WannaTalk/issues/16) | | Felipe  | [  ] |
-| Conectar API da Gemini                         |   | [Issue #17](https://github.com/ES2-UFPI/WannaTalk/issues/17) | | Felipe  | [  ] |
+| Rota de conversa com agente virtual por chat   | Rota que deverá receber e enviar dados validados, tratando a entrada do usuário e a saída resposta do chat. Articular também respostas para casos de desintendimento ou saída de contexto de maneira que mantenha a conversa o mais flúida possível | [Issue #16](https://github.com/ES2-UFPI/WannaTalk/issues/16) |3 | Felipe  | [  ] |
+| Conectar API da Gemini | Configurar para receber mensagens e enviar respostas tratadas e com prompts específicos | [Issue #17](https://github.com/ES2-UFPI/WannaTalk/issues/17) | 4 | Felipe  | [  ] |
 | Definir prompts que serão enviados e testar    |   | [Issue #18](https://github.com/ES2-UFPI/WannaTalk/issues/18) | | | [  ] | 
 | Criar Tela Página Inicial    | Navbar, roteiros em alta apenas para visualização, explicações sobre a plataforma | [Issue #19](https://github.com/ES2-UFPI/WannaTalk/issues/18) | 3 | Enzo | [  ] | 
 
