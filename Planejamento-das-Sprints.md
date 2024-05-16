@@ -34,11 +34,7 @@
 | Criar tela de criação de roteiro               | Tela para preenchimento de todas as informações necessárias para realizar a prática do roteiro, bem como exibi-lo  | [Issue #7](https://github.com/ES2-UFPI/WannaTalk/issues/7)   | 2 | Enzo | [  ] |
 | Criar tela de exibição de pesquisa de roteiros |  Tela com os resultados da pesquisa de roteiro | [Issue #3](https://github.com/ES2-UFPI/WannaTalk/issues/3)   | 3 | Jordana | [  ] |
 | Criar tela de perfil do roteiro (visualização) | Tela com a descrição do roteiro e ações como compartilhar, avaliar, praticar.| [Issue #5](https://github.com/ES2-UFPI/WannaTalk/issues/5)   | 3 | Jordana | [  ] |
-| Criar rota de criação de roteiro               | Rota para solicitação de todas as informações necessárias para realizar a prática do roteiro, bem como exibi-lo
-
-Importante ter validações do conteúdo preenchido e verificação semântica e sintática dos campos textuais
-
-(verificar na parte semântica se há conteúdo indevido) | [Issue #8](https://github.com/ES2-UFPI/WannaTalk/issues/8)   | 3 | | [  ] |
+| Criar rota de criação de roteiro               | Rota para solicitação de todas as informações necessárias para realizar a prática do roteiro, bem como exibi-lo Importante ter validações do conteúdo preenchido e verificação semântica e sintática dos campos textuais (verificar na parte semântica se há conteúdo indevido) | [Issue #8](https://github.com/ES2-UFPI/WannaTalk/issues/8)   | 3 | | [  ] |
 | Criar tela de prática de roteiro               | Tela onde o usuário poderá praticar o roteiro escolhido completamente, intuitivo e acessível a diferentes línguas | [Issue #9](https://github.com/ES2-UFPI/WannaTalk/issues/9)   | 5 | Enzo | [  ] |
 | Criar rota de prática de roteiro               | Rota onde o usuário poderá praticar o roteiro escolhido completamente, é importante que os momentos de fala ocorram precisamente e que o momento de fala do usuário seja captado por voz e verificado o que foi captado da sua voz e o que era pra ser dito | [Issue #10](https://github.com/ES2-UFPI/WannaTalk/issues/10) | 4 | Felipe  | [  ] |
 | Sistema para exbir áudio da voz do agente      |   | [Issue #11](https://github.com/ES2-UFPI/WannaTalk/issues/11) | 6 | | [  ] |
