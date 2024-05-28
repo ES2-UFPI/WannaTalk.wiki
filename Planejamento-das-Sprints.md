@@ -52,31 +52,28 @@
 
 | Membro   | Desempenho | Avaliação |
 |----------|------------|-----------|
-| Felipe Moura         |  ???           |     ???      |
-| Jordana França         |  ???           |     ???      |
-| Enzo Leal         |  ???           |     ???      |
-| Francisco Jhonnatas         |  ???           |     ???      |
+| Felipe Moura         | 3/6 issues           |     1.1      |
+| Jordana França         |      3/4 issues       |     1.2      |
+| Enzo Leal         |  2/3 issues           |     1.2      |
+| Francisco Jhonnatas         |  0/5 issues, ajudou o pessoal do frontend com algumas dúvidas          |     0.5      |
 
 
 #Sprint Review
 * Planejado
-
-...
+- Criação das principais telas da aplicação e da comunicação entre GeminiAI com o usuário
 
 * Implementado
-
-...
+- Maior parte das telas e rotas foi criada, a comunicação com a GeminiAI foi estabelecida
 
 * Sprint Retrospective
 
 Problemas
+- Falha na comunicação inicial para definição de padrão
+- Dependência de atividades (gargalo)
 
-...
 
 Ações
-
-...
-
+- Melhorar comunicação e diminuir dependências
 
 
 
