@@ -60,20 +60,27 @@
 
 #Sprint Review
 * Planejado
-- Criação das principais telas da aplicação e da comunicação entre GeminiAI com o usuário
+
+  Implementar as funcionalidades de: comunicação com o chat, configuração do chat, criação e prática do roteiro, pesquisa de roteiro, visualização do roteiro e tela inicial.
 
 * Implementado
-- Maior parte das telas e rotas foi criada, a comunicação com a GeminiAI foi estabelecida
+  Partes parciais de diferentes funcionalidaes, tais como:  
+
+    Telas de: Pesquisa de roteiro, comunicação com o chat, prática do roteiro, tela inicial e configuração do contexto.
+
+    Comunicação com a GeminiAI, testes de prompts e APIs para retorno de pesquisas e para transferência de informações do banco de dados para 
+    configuração do chat, criação de tabelas e conexão com o banco de dados postgreSQL.
 
 * Sprint Retrospective
 
 Problemas
 - Falha na comunicação inicial para definição de padrão
 - Dependência de atividades (gargalo)
-
+- Equipe dispersa, foco em atividades para features diferentes 
 
 Ações
-- Melhorar comunicação e diminuir dependências
-
+- Melhorar comunicação e zerar a dependência de atividades
+- Planejamento para uma feature por vez (feature escolhida por prioridade)
+- Documentação do que foi feito e como foi feito
 
 
