@@ -58,27 +58,30 @@
 | Francisco Jhonnatas         |  0/5 issues, ajudou o pessoal do frontend com algumas dúvidas          |     0.5      |
 
 
-#Sprint Review
-* Planejado
+# Sprint Review
+
+## Planejado
 
   Implementar as funcionalidades de: comunicação com o chat, configuração do chat, criação e prática do roteiro, pesquisa de roteiro, visualização do roteiro e tela inicial.
 
-* Implementado
-  Partes parciais de diferentes funcionalidaes, tais como:  
+## Implementado
 
-    Telas de: Pesquisa de roteiro, comunicação com o chat, prática do roteiro, tela inicial e configuração do contexto.
+  Partes parciais de diferentes funcionalidades, tais como:  
 
-    Comunicação com a GeminiAI, testes de prompts e APIs para retorno de pesquisas e para transferência de informações do banco de dados para 
-    configuração do chat, criação de tabelas e conexão com o banco de dados postgreSQL.
+   - Telas de: Pesquisa de roteiro, comunicação com o chat, prática do roteiro, tela inicial e configuração do contexto.
 
-* Sprint Retrospective
+   - Comunicação com a GeminiAI, testes de prompts
 
-Problemas
+   - APIs para retorno de pesquisas e para transferência de informações do banco de dados para configuração do chat
+
+## Sprint Retrospective
+
+### Problemas
 - Falha na comunicação inicial para definição de padrão
 - Dependência de atividades (gargalo)
 - Equipe dispersa, foco em atividades para features diferentes 
 
-Ações
+### Ações
 - Melhorar comunicação e zerar a dependência de atividades
 - Planejamento para uma feature por vez (feature escolhida por prioridade)
 - Documentação do que foi feito e como foi feito
