@@ -86,4 +86,19 @@
 - Planejamento para uma feature por vez (feature escolhida por prioridade)
 - Documentação do que foi feito e como foi feito
 
+# 2ª Iteração (em construção)
+| Descrição | Valor |
+|------------|--------|
+| Data de início  | 09/07/2024|
+| Data de término | 23/07/2024|
+| Total de pontos | x pontos|
+| Duração | 14 dias |
+| Líder | Enzo Leal |
 
+# Papéis
+| Papéis | Nome |
+|------------|--------|
+| Desenvolvedor e Revisor  | Felipe Moura |
+| Desenvolvedor e Revisor  | Jordana França |
+| Desenvolvedor e Revisor  | Enzo Leal |
+| Desenvolvedor e Revisor  | Francisco Jhonnatas |
