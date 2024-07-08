@@ -107,9 +107,9 @@
 # História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada |
 |--------------|-----------|--------|--------|-------------|------------|
-| Praticar Roteiro     | Criar tela onde o usuário irá praticar o roteiro e fazer conexão com a IA  | [Issue #4](https://github.com/ES2-UFPI/WannaTalk/issues/4)   | 8 | Fulano | [  ] |
-| Criação de Roteiro | Criar tela onde o usuário irá criar o roteiro e implementar | [Issue #6](https://github.com/ES2-UFPI/WannaTalk/issues/6)   | 5 | Fulano | [  ] |
-| Alterar Roteiro                      | Possibilitar que o usuário possa alterar e editar seu roteiro | [Issue #20](https://github.com/ES2-UFPI/WannaTalk/issues/20) | 3 | Fulano | [  ] |
+| Praticar Roteiro     | Criar tela onde o usuário irá praticar o roteiro e fazer conexão com a IA  | [Issue #52](https://github.com/ES2-UFPI/WannaTalk/issues/52)  [Issue #46](https://github.com/ES2-UFPI/WannaTalk/issues/46)  | 8 | Fulano | [  ] |
+| Criação de Roteiro | Criar tela onde o usuário irá criar o roteiro e implementar | [Issue #41](https://github.com/ES2-UFPI/WannaTalk/issues/41) [Issue #42](https://github.com/ES2-UFPI/WannaTalk/issues/42) [Issue #43](https://github.com/ES2-UFPI/WannaTalk/issues/43) [Issue #47](https://github.com/ES2-UFPI/WannaTalk/issues/47) [Issue #53](https://github.com/ES2-UFPI/WannaTalk/issues/53) | 5 | Fulano | [  ] |
+| Alterar Roteiro                      | Possibilitar que o usuário possa alterar e editar seu roteiro | [Issue #48](https://github.com/ES2-UFPI/WannaTalk/issues/48) [Issue #54](https://github.com/ES2-UFPI/WannaTalk/issues/54) | 3 | Fulano | [  ] |
 | Escolher Roteiro               | Criar cards mínimos e expandidos (com maiores detalhes) | [Issue #7](https://github.com/ES2-UFPI/WannaTalk/issues/7)   | 3 | Fulano | [  ] |
 | Pesquisar Roteiro |  Criar funcionalidade de pesquisar roteiros a partir de certos requisitos | [Issue #3](https://github.com/ES2-UFPI/WannaTalk/issues/3)   | 2 | Fulano | [  ] |
 | Visualizar Sugestões de Leitura | Mostrar ao usuário roteiros similares ao que ele está praticando | [Issue #5](https://github.com/ES2-UFPI/WannaTalk/issues/5)   | 3 | Fulano | [  ] |
