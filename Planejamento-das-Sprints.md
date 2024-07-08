@@ -107,9 +107,9 @@
 # História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada |
 |--------------|-----------|--------|--------|-------------|------------|
-| Praticar Roteiro     | a  | [Issue #4](https://github.com/ES2-UFPI/WannaTalk/issues/4)   | x | Fulano | [  ] |
-| Criação de Roteiro | a | [Issue #6](https://github.com/ES2-UFPI/WannaTalk/issues/6)   | x | Fulano | [  ] |
-| Alterar Roteiro                      | a | [Issue #20](https://github.com/ES2-UFPI/WannaTalk/issues/20) | x | Fulano | [  ] |
-| Escolher Roteiro               | a  | [Issue #7](https://github.com/ES2-UFPI/WannaTalk/issues/7)   | x | Fulano | [  ] |
-| Pesquisar Roteiro |  a | [Issue #3](https://github.com/ES2-UFPI/WannaTalk/issues/3)   | x | Fulano | [  ] |
+| Praticar Roteiro     | Criar tela onde o usuário irá praticar o roteiro e fazer conexão com a IA  | [Issue #4](https://github.com/ES2-UFPI/WannaTalk/issues/4)   | x | Fulano | [  ] |
+| Criação de Roteiro | Criar tela onde o usuário irá criar o roteiro e implementar (...) | [Issue #6](https://github.com/ES2-UFPI/WannaTalk/issues/6)   | x | Fulano | [  ] |
+| Alterar Roteiro                      | Possibilitar que o usuário possa alterar e editar seu roteiro | [Issue #20](https://github.com/ES2-UFPI/WannaTalk/issues/20) | x | Fulano | [  ] |
+| Escolher Roteiro               | Criar estrutura do roteiro e fazer conexão com Back-end  | [Issue #7](https://github.com/ES2-UFPI/WannaTalk/issues/7)   | x | Fulano | [  ] |
+| Pesquisar Roteiro |  Criar funcionalidade de pesquisar roteiros a partir de certos requisitos | [Issue #3](https://github.com/ES2-UFPI/WannaTalk/issues/3)   | x | Fulano | [  ] |
 | Visualizar Sugestões de Leitura | a | [Issue #5](https://github.com/ES2-UFPI/WannaTalk/issues/5)   | x | Fulano | [  ] |
