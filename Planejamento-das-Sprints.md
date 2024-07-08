@@ -91,7 +91,7 @@
 |------------|--------|
 | Data de início  | 09/07/2024|
 | Data de término | 23/07/2024|
-| Total de pontos | x pontos|
+| Total de pontos | 24 pontos|
 | Duração | 14 dias |
 | Líder | Enzo Leal |
 
@@ -110,6 +110,6 @@
 | Praticar Roteiro     | Criar tela onde o usuário irá praticar o roteiro e fazer conexão com a IA  | [Issue #52](https://github.com/ES2-UFPI/WannaTalk/issues/52)  [Issue #46](https://github.com/ES2-UFPI/WannaTalk/issues/46)  | 8 | Fulano | [  ] |
 | Criação de Roteiro | Criar tela onde o usuário irá criar o roteiro e implementar | [Issue #41](https://github.com/ES2-UFPI/WannaTalk/issues/41) [Issue #42](https://github.com/ES2-UFPI/WannaTalk/issues/42) [Issue #43](https://github.com/ES2-UFPI/WannaTalk/issues/43) [Issue #47](https://github.com/ES2-UFPI/WannaTalk/issues/47) [Issue #53](https://github.com/ES2-UFPI/WannaTalk/issues/53) | 5 | Fulano | [  ] |
 | Alterar Roteiro                      | Possibilitar que o usuário possa alterar e editar seu roteiro | [Issue #48](https://github.com/ES2-UFPI/WannaTalk/issues/48) [Issue #54](https://github.com/ES2-UFPI/WannaTalk/issues/54) | 3 | Fulano | [  ] |
-| Escolher Roteiro               | Criar cards mínimos e expandidos (com maiores detalhes) | [Issue #7](https://github.com/ES2-UFPI/WannaTalk/issues/7)   | 3 | Fulano | [  ] |
-| Pesquisar Roteiro |  Criar funcionalidade de pesquisar roteiros a partir de certos requisitos | [Issue #3](https://github.com/ES2-UFPI/WannaTalk/issues/3)   | 2 | Fulano | [  ] |
-| Visualizar Sugestões de Leitura | Mostrar ao usuário roteiros similares ao que ele está praticando | [Issue #5](https://github.com/ES2-UFPI/WannaTalk/issues/5)   | 3 | Fulano | [  ] |
+| Escolher Roteiro               | Criar cards mínimos e expandidos (com maiores detalhes) | [Issue #49](https://github.com/ES2-UFPI/WannaTalk/issues/49) [Issue #55](https://github.com/ES2-UFPI/WannaTalk/issues/55)  | 3 | Fulano | [  ] |
+| Pesquisar Roteiro |  Criar funcionalidade de pesquisar roteiros a partir de certos requisitos | [Issue #50](https://github.com/ES2-UFPI/WannaTalk/issues/50) [Issue #56](https://github.com/ES2-UFPI/WannaTalk/issues/56)   | 2 | Fulano | [  ] |
+| Visualizar Sugestões de Leitura | Mostrar ao usuário roteiros similares ao que ele está praticando | [Issue #51](https://github.com/ES2-UFPI/WannaTalk/issues/51) [Issue #57](https://github.com/ES2-UFPI/WannaTalk/issues/57)   | 3 | Fulano | [  ] |
