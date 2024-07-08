@@ -102,3 +102,14 @@
 | Desenvolvedor e Revisor  | Jordana França |
 | Desenvolvedor e Revisor  | Enzo Leal |
 | Desenvolvedor e Revisor  | Francisco Jhonnatas |
+
+
+# História Planejada do Sprint
+| Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada |
+|--------------|-----------|--------|--------|-------------|------------|
+| Praticar Roteiro     | a  | [Issue #4](https://github.com/ES2-UFPI/WannaTalk/issues/4)   | x | Fulano | [  ] |
+| Criação de Roteiro | a | [Issue #6](https://github.com/ES2-UFPI/WannaTalk/issues/6)   | x | Fulano | [  ] |
+| Alterar Roteiro                      | a | [Issue #20](https://github.com/ES2-UFPI/WannaTalk/issues/20) | x | Fulano | [  ] |
+| Escolher Roteiro               | a  | [Issue #7](https://github.com/ES2-UFPI/WannaTalk/issues/7)   | x | Fulano | [  ] |
+| Pesquisar Roteiro |  a | [Issue #3](https://github.com/ES2-UFPI/WannaTalk/issues/3)   | x | Fulano | [  ] |
+| Visualizar Sugestões de Leitura | a | [Issue #5](https://github.com/ES2-UFPI/WannaTalk/issues/5)   | x | Fulano | [  ] |
