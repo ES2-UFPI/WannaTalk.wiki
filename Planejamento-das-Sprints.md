@@ -86,7 +86,7 @@
 - Planejamento para uma feature por vez (feature escolhida por prioridade)
 - Documentação do que foi feito e como foi feito
 
-# 2ª Iteração (em construção)
+# 2ª Iteração
 | Descrição | Valor |
 |------------|--------|
 | Data de início  | 09/07/2024|
