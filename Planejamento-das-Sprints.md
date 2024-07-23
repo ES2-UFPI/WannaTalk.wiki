@@ -113,3 +113,12 @@
 | Escolher Roteiro               | Criar dois tipos de cards: os com poucos detalhes e os com maiores detalhes do Roteiro) | [Issue #49](https://github.com/ES2-UFPI/WannaTalk/issues/49) [Issue #55](https://github.com/ES2-UFPI/WannaTalk/issues/55)  | 3 | Fulano | [  ] |
 | Pesquisar Roteiro |  Criar funcionalidade de pesquisar roteiros a partir de certos requisitos | [Issue #50](https://github.com/ES2-UFPI/WannaTalk/issues/50) [Issue #56](https://github.com/ES2-UFPI/WannaTalk/issues/56)   | 2 | Fulano | [  ] |
 | Visualizar Sugestões de Roteiro | Mostrar ao usuário roteiros similares ao que ele está praticando | [Issue #51](https://github.com/ES2-UFPI/WannaTalk/issues/51) [Issue #57](https://github.com/ES2-UFPI/WannaTalk/issues/57)   | 3 | Fulano | [  ] |
+
+# Avaliação do Desempenho
+
+| Membro   | Desempenho | Avaliação |
+|----------|------------|-----------|
+| Felipe Moura         | Fez a mudança de tecnologia do projeto (next para React), criou rotas para as telas de Criar roteiro e Praticar roteirp        |     1.2     |
+| Jordana França         |      Tela de praticar roteiro, componente Informações do Roteiro e finalização da Tela de Criar Roteiro       |     1.2      |
+| Enzo Leal         |  Componente Personagens do Roteiro, Componente Escolher Roteiro           |     1.1      |
+| Francisco Jhonnatas         |  Fez componente Criar Roteiro, Fez tela de pesquisar roteiro e rota de pesquisar roteiro          |     0.5      |
