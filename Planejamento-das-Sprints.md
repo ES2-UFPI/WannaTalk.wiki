@@ -136,7 +136,7 @@
 |------------|--------|--------|
 | Teste para Pesquisar roteiro  | [Issue #108](https://github.com/ES2-UFPI/WannaTalk/issues/108) | Enzo Leal |
 | Teste para a Prática de Roteiro e Teste para a criação de Formulário  | [Issue #104](https://github.com/ES2-UFPI/WannaTalk/issues/104) | Jordana França |
-|Teste para rota getDifficulties | [Issue#119] | Felipe Moura |
+|Teste para rota getDifficulties | [Issue#119](https://github.com/orgs/ES2-UFPI/projects/29/views/1?pane=issue&itemId=74001832) | Felipe Moura |
 | | | Francisco Jhonnatas |
 
 # Refactoring
