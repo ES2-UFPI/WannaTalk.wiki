@@ -128,7 +128,6 @@
 |------------|--------|
 | Data de início  | 01/08/2024|
 | Data de término | 08/08/2024|
-| Total de pontos | 24 pontos|
 | Duração | 7 dias |
 | Líder | Francisco Jhonnatas e Jordana |
 
