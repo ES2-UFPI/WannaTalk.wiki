@@ -136,7 +136,7 @@
 |------------|--------|--------|
 | Teste para Pesquisar roteiro  | [Issue #108](https://github.com/ES2-UFPI/WannaTalk/issues/108) | Enzo Leal |
 | Teste para a Prática de Roteiro e Teste para a criação de Formulário  | [Issue #104](https://github.com/ES2-UFPI/WannaTalk/issues/104) | Jordana França |
-| | | Felipe Moura |
+|Teste para rota getDifficulties | [Issue#119] | Felipe Moura |
 | | | Francisco Jhonnatas |
 
 # Refactoring
@@ -146,6 +146,11 @@
 | Refactoring do componente Pesquisar roteiro  | [Issue #114](https://github.com/ES2-UFPI/WannaTalk/issues/114) | Jordana França |
 | | | Felipe Moura |
 | | | Francisco Jhonnatas |
+
+# Padrões de projeto
+**PROXY**: Implementado na rota de pesquisa de roteiro, utilizou-se cache de tamanho 100 para testes iniciais, a lógica desenvolvida para substituição foi a de substituição pelo menos recentemente usado.
+
+**PROTOTYPE**: Implementado na rota de criação de roteiro, utilizou-se uma classe Roteiro com os atributos típicos de um roteiro.
 
 # Avaliação do Desempenho
 
