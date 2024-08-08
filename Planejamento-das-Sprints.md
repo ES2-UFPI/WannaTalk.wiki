@@ -122,3 +122,37 @@
 | Jordana França         |      Tela de praticar roteiro, componente Informações do Roteiro e finalização da Tela de Criar Roteiro       |     1.2      |
 | Enzo Leal         |  Componente Personagens do Roteiro, Componente Escolher Roteiro           |     1.1      |
 | Francisco Jhonnatas         |  Fez componente Criar Roteiro, Fez tela de pesquisar roteiro e rota de pesquisar roteiro          |     0.5      |
+
+# 3ª Iteração
+| Descrição | Valor |
+|------------|--------|
+| Data de início  | 01/08/2024|
+| Data de término | 08/08/2024|
+| Total de pontos | 24 pontos|
+| Duração | 7 dias |
+| Líder | Francisco Jhonnatas e Jordana |
+
+# Testes
+| Descrição | Issue | Nome |
+|------------|--------|--------|
+| Teste para Pesquisar roteiro  | [Issue #108](https://github.com/ES2-UFPI/WannaTalk/issues/108) | Enzo Leal |
+| Teste para a Prática de Roteiro e Teste para a criação de Formulário  | [Issue #104](https://github.com/ES2-UFPI/WannaTalk/issues/104) | Jordana França |
+| | | Felipe Moura |
+| | | Francisco Jhonnatas |
+
+# Refactoring
+| Descrição | Issue | Nome |
+|------------|--------|--------|
+| Refactoring do componente Persona  | [Issue #111](https://github.com/ES2-UFPI/WannaTalk/issues/111) | Enzo Leal |
+| Refactoring do componente Pesquisar roteiro  | [Issue #114](https://github.com/ES2-UFPI/WannaTalk/issues/114) | Jordana França |
+| | | Felipe Moura |
+| | | Francisco Jhonnatas |
+
+# Avaliação do Desempenho
+
+| Membro   | Desempenho | Avaliação |
+|----------|------------|-----------|
+| Felipe Moura         | Implementou o padrão de projeto Proxy no Pesquisar roteiro        |     1.0     |
+| Jordana França         |      Alterou a tela de praticar roteiro, incluiu botões para ouvir o texto e um botão de microfone para capturar a voz do usuário       |     1.0      |
+| Enzo Leal         |  Editou a tela de pesquisa de roteiro           |     1.0      |
+| Francisco Jhonnatas         |  Finalização da integração da criação de roteiro com o envio do formato dos diálogos, fez a tela de sucesso e editou a tela inicial |     1.0      |
